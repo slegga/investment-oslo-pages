@@ -657,53 +657,6 @@
     }
   },
   {
-    "ticker": "FRO",
-    "navn": "Frontline",
-    "regnskap_navn": "FRONTLINE DRIFT AS",
-    "organisasjonsnummer": "870898932",
-    "oslobors_issuer_id": 6117,
-    "naeringskode": "68.120",
-    "naeringskode_beskrivelse": "Utvikling og salg av byggeprosjekter",
-    "totalt_antall_i_markedet": null,
-    "selskapstype": "vanlig",
-    "estimert_mcap_aar": 38470214662.60616,
-    "estimert_mcap_kvartal": 58983803515.809685,
-    "prosent_dager_omsetning": 100,
-    "siste_kvartalsrapport": {
-      "aar": 2026,
-      "kvartal": 2,
-      "rapport_dato": "2026-08-28",
-      "rapport_pdf_url": "https://cdn.prod.nntech.io/company-events/reports/004d4a02-e20f-3b57-a856-1e7e7f4a7731/report.pdf",
-      "valuta": "USD",
-      "omsetning": 1018679000.0,
-      "driftsresultat": 671501000.0,
-      "ebitda": null,
-      "ebit": 671501000.0,
-      "nettoresultat": 659172000.0,
-      "resultat_per_aksje": 2.96,
-      "sum_eiendeler": 5812734000.0,
-      "sum_egenkapital": 3154678000.0,
-      "sum_gjeld": 2658056000.0,
-      "kontanter": 321424000.0,
-      "kontantstroem_drift": 579487000.0
-    },
-    "siste_aarsregnskap": {
-      "fra_dato": "2025-01-01",
-      "til_dato": "2025-12-31",
-      "valuta": "NOK",
-      "aarsresultat": -63660.0,
-      "totalresultat": null,
-      "sum_driftsinntekter": 300000.0,
-      "driftsresultat": -730820.0,
-      "sum_egenkapital": 14307395.0,
-      "sum_eiendeler": 14940455.0,
-      "sum_gjeld": 633059.0,
-      "antall_ansatte": 0,
-      "regnskapstype": "SELSKAP",
-      "regnskapsregler": "regnskapslovenAlminneligRegler"
-    }
-  },
-  {
     "ticker": "GJF",
     "navn": "Gjensidige Forsikring",
     "regnskap_navn": null,
@@ -1870,36 +1823,6 @@
     }
   },
   {
-    "ticker": "OSUN",
-    "navn": "Ocean Sun",
-    "regnskap_navn": "OCEAN SUN AS",
-    "organisasjonsnummer": "917619751",
-    "oslobors_issuer_id": 12817,
-    "naeringskode": "71.129",
-    "naeringskode_beskrivelse": "Annen teknisk konsulentvirksomhet",
-    "totalt_antall_i_markedet": null,
-    "selskapstype": "vanlig",
-    "estimert_mcap_aar": 16009803.800008757,
-    "estimert_mcap_kvartal": null,
-    "prosent_dager_omsetning": 96,
-    "siste_kvartalsrapport": null,
-    "siste_aarsregnskap": {
-      "fra_dato": "2025-01-01",
-      "til_dato": "2025-12-31",
-      "valuta": "NOK",
-      "aarsresultat": -20593000.0,
-      "totalresultat": null,
-      "sum_driftsinntekter": 11211000.0,
-      "driftsresultat": -21195000.0,
-      "sum_egenkapital": 17174000.0,
-      "sum_eiendeler": 24826000.0,
-      "sum_gjeld": 7651000.0,
-      "antall_ansatte": 12,
-      "regnskapstype": "KONSERN",
-      "regnskapsregler": "regnskapslovenAlminneligRegler"
-    }
-  },
-  {
     "ticker": "PEXIP",
     "navn": "Pexip Holding",
     "regnskap_navn": "PEXIP HOLDING ASA",
@@ -2317,6 +2240,22 @@
       "regnskapstype": "KONSERN",
       "regnskapsregler": "IFRS"
     }
+  },
+  {
+    "ticker": "SUBC",
+    "navn": "Subsea 7",
+    "regnskap_navn": null,
+    "organisasjonsnummer": null,
+    "oslobors_issuer_id": 6030,
+    "naeringskode": null,
+    "naeringskode_beskrivelse": null,
+    "totalt_antall_i_markedet": null,
+    "selskapstype": "vanlig",
+    "estimert_mcap_aar": null,
+    "estimert_mcap_kvartal": null,
+    "prosent_dager_omsetning": 100,
+    "siste_kvartalsrapport": null,
+    "siste_aarsregnskap": null
   },
   {
     "ticker": "TECH",
