@@ -366,10 +366,17 @@
                 document.getElementById('loading-indicator').style.display = 'none';
                 document.getElementById('content').style.display = 'block';
                 
-                // Get portfolio names that have development data, in portefolje order
+                // Get portfolio names that have development data, sorted by value (latest kjopssum), highest first
+                const latestValue = (name) => {
+                    const arr = utviklingByPortefolje[name] || [];
+                    let best = null;
+                    arr.forEach(d => { if (!best || d.kjopsdato > best.kjopsdato) best = d; });
+                    return best ? best.kjopssum : 0;
+                };
                 const pNames = portefoljer
                     .map(p => p.porteføljenavn)
-                    .filter(name => utviklingByPortefolje[name] && utviklingByPortefolje[name].length > 0);
+                    .filter(name => utviklingByPortefolje[name] && utviklingByPortefolje[name].length > 0)
+                    .sort((a, b) => latestValue(b) - latestValue(a));
 
                 // Default synlig: 'Størst' + alle ' bytt4'. Gamle enkel-porteføljer
                 // beholdes valgbare via checkboxene under.
