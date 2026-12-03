@@ -12505,7 +12505,7 @@
     "portefolje_id": 11,
     "porteføljenavn": "undervurdert år bytt4",
     "kjopsdato": "2026-12-01",
-    "kjopssum": 82898.79539999999,
+    "kjopssum": 72812.4072,
     "kommentar": null,
     "kilde": "rebalansering"
   },
@@ -12523,7 +12523,7 @@
     "portefolje_id": 13,
     "porteføljenavn": "undervurdert kvartal bytt4",
     "kjopsdato": "2026-12-01",
-    "kjopssum": 78638.62865,
+    "kjopssum": 69677.789,
     "kommentar": null,
     "kilde": "rebalansering"
   },
@@ -12541,7 +12541,7 @@
     "portefolje_id": 15,
     "porteføljenavn": "undervurdertvurdert log år bytt4",
     "kjopsdato": "2026-12-01",
-    "kjopssum": 90202.4254,
+    "kjopssum": 80116.0372,
     "kommentar": null,
     "kilde": "rebalansering"
   },
@@ -12658,7 +12658,7 @@
     "portefolje_id": 11,
     "porteføljenavn": "undervurdert år bytt4",
     "kjopsdato": "2026-12-02",
-    "kjopssum": 84019.0,
+    "kjopssum": 73796.33,
     "kommentar": null,
     "kilde": "verdi"
   },
@@ -12676,7 +12676,7 @@
     "portefolje_id": 13,
     "porteføljenavn": "undervurdert kvartal bytt4",
     "kjopsdato": "2026-12-02",
-    "kjopssum": 78939.54,
+    "kjopssum": 69944.57,
     "kommentar": null,
     "kilde": "verdi"
   },
@@ -12694,7 +12694,7 @@
     "portefolje_id": 15,
     "porteføljenavn": "undervurdertvurdert log år bytt4",
     "kjopsdato": "2026-12-02",
-    "kjopssum": 91247.26,
+    "kjopssum": 81046.18,
     "kommentar": null,
     "kilde": "verdi"
   },
