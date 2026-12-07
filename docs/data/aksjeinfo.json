@@ -329,6 +329,36 @@
     }
   },
   {
+    "ticker": "BALT",
+    "navn": "Baltic Sea Properties",
+    "regnskap_navn": "BALTIC SEA PROPERTIES AS",
+    "organisasjonsnummer": "988691771",
+    "oslobors_issuer_id": 12584,
+    "naeringskode": "64.220",
+    "naeringskode_beskrivelse": "Spesielle holdingselskaper",
+    "totalt_antall_i_markedet": null,
+    "selskapstype": "vanlig",
+    "estimert_mcap_aar": 1223991438.6596205,
+    "estimert_mcap_kvartal": null,
+    "prosent_dager_omsetning": 85,
+    "siste_kvartalsrapport": null,
+    "siste_aarsregnskap": {
+      "fra_dato": "2025-01-01",
+      "til_dato": "2025-12-31",
+      "valuta": "NOK",
+      "aarsresultat": 45821000.0,
+      "totalresultat": 49452000.0,
+      "sum_driftsinntekter": 132946000.0,
+      "driftsresultat": 98906000.0,
+      "sum_egenkapital": 647537000.0,
+      "sum_eiendeler": 1552135000.0,
+      "sum_gjeld": 904598000.0,
+      "antall_ansatte": 0,
+      "regnskapstype": "KONSERN",
+      "regnskapsregler": "IFRS"
+    }
+  },
+  {
     "ticker": "BONHR",
     "navn": "Bonheur",
     "regnskap_navn": "Bonheur ASA",
@@ -1200,36 +1230,6 @@
       "antall_ansatte": 2911,
       "regnskapstype": "KONSERN",
       "regnskapsregler": "IFRS"
-    }
-  },
-  {
-    "ticker": "MPCES",
-    "navn": "MPC Energy Solutions",
-    "regnskap_navn": "ENERGY SOLUTIONS AS",
-    "organisasjonsnummer": "922999872",
-    "oslobors_issuer_id": 12844,
-    "naeringskode": "43.210",
-    "naeringskode_beskrivelse": "Elektrisk installasjonsarbeid",
-    "totalt_antall_i_markedet": null,
-    "selskapstype": "vanlig",
-    "estimert_mcap_aar": 11237525.740661519,
-    "estimert_mcap_kvartal": null,
-    "prosent_dager_omsetning": 96,
-    "siste_kvartalsrapport": null,
-    "siste_aarsregnskap": {
-      "fra_dato": "2025-01-01",
-      "til_dato": "2025-12-31",
-      "valuta": "NOK",
-      "aarsresultat": -3853.0,
-      "totalresultat": -3853.0,
-      "sum_driftsinntekter": 0.0,
-      "driftsresultat": -3853.0,
-      "sum_egenkapital": -27959.0,
-      "sum_eiendeler": 16838.0,
-      "sum_gjeld": 44797.0,
-      "antall_ansatte": 0,
-      "regnskapstype": "SELSKAP",
-      "regnskapsregler": "regnskapslovenAlminneligRegler"
     }
   },
   {
