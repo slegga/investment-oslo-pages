@@ -33,9 +33,37 @@
         }
 
         header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 1rem;
             margin-bottom: 2rem;
             border-bottom: 1px solid var(--border-color);
             padding-bottom: 1rem;
+        }
+
+        .header-nav {
+            display: flex;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            display: inline-block;
+            color: var(--mcap-color);
+            background: rgba(76, 201, 240, 0.08);
+            border: 1px solid rgba(76, 201, 240, 0.3);
+            padding: 0.45rem 0.9rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background 0.15s;
+        }
+
+        .nav-link:hover {
+            background: rgba(76, 201, 240, 0.18);
         }
 
         h1 {
@@ -249,8 +277,13 @@
 <body>
     <div class="container">
         <header>
-            <h1>Oslo Børs Porteføljer</h1>
-            <div id="last-updated" class="last-updated">Laster data...</div>
+            <div>
+                <h1>Oslo Børs Porteføljer</h1>
+                <div id="last-updated" class="last-updated">Laster data...</div>
+            </div>
+            <nav class="header-nav">
+                <a class="nav-link" href="vekter.html">Vektutvikling →</a>
+            </nav>
         </header>
 
         <div id="error-container" class="error-message"></div>
