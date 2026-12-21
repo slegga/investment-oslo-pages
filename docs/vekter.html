@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vektutvikling – Oslo Børs Porteføljer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-color: #1a1a2e;
+            --card-bg: #16213e;
+            --text-light: #e0e0e0;
+            --text-muted: #a0a0a0;
+            --border-color: #2a2a4e;
+            --accent: #4cc9f0;
+            --link: #4cc9f0;
+            --positive: #4ade80;
+            --negative: #f87171;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--link);
+            text-decoration: none;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+        .back-link:hover { text-decoration: underline; }
+
+        header {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        h1 {
+            margin: 0 0 0.35rem 0;
+            font-weight: 600;
+            font-size: 2.25rem;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        section {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            margin: 0 0 0.35rem 0;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .section-sub {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin: 0 0 1rem 0;
+        }
+
+        .controls-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .control-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-right: 0.2rem;
+        }
+
+        .btn-group {
+            display: inline-flex;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .btn-group button,
+        .quick-btn {
+            background: transparent;
+            color: var(--text-light);
+            border: none;
+            padding: 0.45rem 0.9rem;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: background 0.15s, color 0.15s;
+        }
+
+        .btn-group button + button {
+            border-left: 1px solid var(--border-color);
+        }
+
+        .btn-group button:hover,
+        .quick-btn:hover {
+            background: rgba(76, 201, 240, 0.12);
+        }
+
+        .btn-group button.active {
+            background: var(--accent);
+            color: #0d1321;
+            font-weight: 600;
+        }
+
+        .quick-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+        }
+
+        .quick-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .quick-btn {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 0.85rem;
+            padding: 0.35rem 0.75rem;
+        }
+
+        .quick-btn.active {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .search-input {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: var(--text-light);
+            padding: 0.4rem 0.75rem;
+            font-size: 0.9rem;
+            min-width: 200px;
+        }
+        .search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item {
+            background: var(--card-bg);
+            padding: 0.9rem 1.1rem;
+            border-radius: 8px;
+        }
+
+        .info-label {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .info-value {
+            font-size: 1.15rem;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .info-note {
+            background: rgba(76, 201, 240, 0.08);
+            border: 1px solid rgba(76, 201, 240, 0.25);
+            color: var(--text-light);
+            padding: 0.75rem 1rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: none;
+        }
+
+        .chart-container {
+            height: 440px;
+            position: relative;
+        }
+
+        .chart-container-sm {
+            height: 250px;
+            position: relative;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 0.6rem 0.5rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+            white-space: nowrap;
+        }
+
+        th {
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            user-select: none;
+        }
+
+        th.sortable {
+            cursor: pointer;
+        }
+        th.sortable:hover {
+            color: var(--text-light);
+        }
+
+        td.number, th.number {
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+
+        tbody tr {
+            cursor: pointer;
+            transition: background 0.12s;
+        }
+        tbody tr:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .color-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 0.5rem;
+            vertical-align: middle;
+        }
+
+        .vekt-checkbox {
+            accent-color: var(--accent);
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+            vertical-align: middle;
+        }
+
+        .change-positive { color: var(--positive); }
+        .change-negative { color: var(--negative); }
+        .muted { color: var(--text-muted); }
+
+        .error-message {
+            background-color: rgba(248, 113, 113, 0.1);
+            color: var(--negative);
+            padding: 1rem;
+            border-radius: 6px;
+            border: 1px solid rgba(248, 113, 113, 0.25);
+            margin-bottom: 1rem;
+            display: none;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 4rem;
+            color: var(--text-muted);
+            font-size: 1.15rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a class="back-link" href="index.html">← Tilbake til oversikt</a>
+
+        <header>
+            <h1>Vektutvikling</h1>
+            <div id="last-updated" class="last-updated">Laster data...</div>
+        </header>
+
+        <div id="error-container" class="error-message"></div>
+        <div id="loading-indicator" class="loading">Laster vekthistorikk...</div>
+
+        <div id="content" style="display: none;">
+            <div class="controls-bar">
+                <div class="control-group">
+                    <span class="control-label">Periode</span>
+                    <div class="btn-group" id="periode-buttons">
+                        <button type="button" data-value="år">År</button>
+                        <button type="button" data-value="kvartal">Kvartal</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <span class="control-label">Selskapstype</span>
+                    <div class="btn-group" id="type-buttons">
+                        <button type="button" data-value="vanlig">Vanlig</button>
+                        <button type="button" data-value="holding">Holding</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <span class="control-label">Måltall</span>
+                    <div class="btn-group" id="metrikk-buttons">
+                        <button type="button" data-value="prosent_vekt">Prosentvekt (%)</button>
+                        <button type="button" data-value="grunn_vekt">Grunnvekt</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-grid" id="summary-grid"></div>
+
+            <section>
+                <h2 id="chart-title">Prosentvekt over tid</h2>
+                <p class="section-sub" id="chart-subtitle">Mandags-snapshots fra vektmodellen. Huk av eller fjern vekter i tabellen under.</p>
+                <div id="metric-note" class="info-note"></div>
+                <div class="quick-bar">
+                    <div class="quick-buttons">
+                        <button type="button" class="quick-btn" data-preset="top8">Topp 8</button>
+                        <button type="button" class="quick-btn" data-preset="top15">Topp 15</button>
+                        <button type="button" class="quick-btn" data-preset="all">Alle</button>
+                        <button type="button" class="quick-btn" data-preset="none">Ingen</button>
+                    </div>
+                    <span id="selected-count" class="muted" style="font-size: 0.88rem;"></span>
+                </div>
+                <div class="chart-container">
+                    <canvas id="vektChart"></canvas>
+                </div>
+            </section>
+
+            <section>
+                <h2>Modellfeil over tid (standardavvik prosent)</h2>
+                <p class="section-sub">Lavere verdi betyr mindre avvik mellom estimert og faktisk markedsverdi på tvers av selskapene.</p>
+                <div class="chart-container-sm">
+                    <canvas id="feilChart"></canvas>
+                </div>
+            </section>
+
+            <section>
+                <div class="quick-bar">
+                    <div>
+                        <h2>Alle vekter</h2>
+                        <p class="section-sub" style="margin-bottom: 0;">Klikk på en rad for å slå linjen av eller på i grafen.</p>
+                    </div>
+                    <input type="search" id="search-input" class="search-input" placeholder="Filtrer vektnavn...">
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 36px;"></th>
+                                <th class="sortable" data-sort="vekt_navn">Vekt</th>
+                                <th class="number sortable" data-sort="siste_abs">Siste %</th>
+                                <th class="number sortable" data-sort="endring">Endring</th>
+                                <th class="number sortable" data-sort="min_p">Min %</th>
+                                <th class="number sortable" data-sort="maks_p">Maks %</th>
+                                <th class="number sortable" data-sort="grunn_vekt">Grunnvekt</th>
+                                <th class="number sortable" data-sort="antall">Selskaper</th>
+                            </tr>
+                        </thead>
+                        <tbody id="vekt-table-body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        const PALETTE = [
+            '#4cc9f0', '#f72585', '#4ade80', '#ffbe0b', '#fb5607',
+            '#8338ec', '#3a86ff', '#06d6a0', '#ff6b6b', '#ffd166',
+            '#a855f7', '#22d3ee', '#f97316', '#84cc16', '#ec4899',
+            '#60a5fa', '#34d399', '#fbbf24', '#c084fc', '#fb7185',
+            '#38bdf8', '#a3e635', '#f472b6', '#818cf8', '#2dd4bf',
+            '#facc15', '#e879f9', '#93c5fd', '#86efac', '#fda4af',
+            '#67e8f9', '#bef264'
+        ];
+
+        const fmtDateLong = s => s
+            ? new Intl.DateTimeFormat('nb-NO', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(s + 'T00:00:00'))
+            : '—';
+
+        const fmtNum = (v, frac = 2) => v == null
+            ? '—'
+            : new Intl.NumberFormat('nb-NO', { minimumFractionDigits: frac, maximumFractionDigits: frac }).format(v);
+
+        const fmtInt = v => v == null
+            ? '—'
+            : new Intl.NumberFormat('nb-NO', { maximumFractionDigits: 0 }).format(v);
+
+        const fmtLabel = navn => navn.replace(/_/g, ' ');
+
+        const qs = new URLSearchParams(window.location.search);
+        const state = {
+            periode: qs.get('periode') === 'kvartal' ? 'kvartal' : 'år',
+            selskapstype: qs.get('type') === 'holding' ? 'holding' : 'vanlig',
+            metrikk: qs.get('metrikk') === 'grunn_vekt' ? 'grunn_vekt' : 'prosent_vekt',
+            selected: new Set(),
+            preset: 'top8',
+            search: '',
+            sortCol: 'siste_abs',
+            sortAsc: false,
+            raw: [],
+            colorByVekt: new Map(),
+            vektChart: null,
+            feilChart: null,
+        };
+
+        function showError(msg) {
+            document.getElementById('loading-indicator').style.display = 'none';
+            const el = document.getElementById('error-container');
+            el.textContent = msg;
+            el.style.display = 'block';
+        }
+
+        function syncUrl() {
+            const params = new URLSearchParams();
+            params.set('periode', state.periode);
+            params.set('type', state.selskapstype);
+            if (state.metrikk !== 'prosent_vekt') {
+                params.set('metrikk', state.metrikk);
+            }
+            history.replaceState(null, '', '?' + params.toString());
+        }
+
+        function syncButtons() {
+            document.querySelectorAll('#periode-buttons button').forEach(b => {
+                b.classList.toggle('active', b.dataset.value === state.periode);
+            });
+            document.querySelectorAll('#type-buttons button').forEach(b => {
+                b.classList.toggle('active', b.dataset.value === state.selskapstype);
+            });
+            document.querySelectorAll('#metrikk-buttons button').forEach(b => {
+                b.classList.toggle('active', b.dataset.value === state.metrikk);
+            });
+            document.querySelectorAll('.quick-btn').forEach(b => {
+                b.classList.toggle('active', b.dataset.preset === state.preset);
+            });
+        }
+
+        function getFilteredData() {
+            const rows = state.raw.filter(
+                r => r.periode_rapport === state.periode && r.selskapstype === state.selskapstype
+            );
+            const dateSet = new Set();
+            const byVekt = new Map();
+            const feilByDate = new Map();
+
+            for (const r of rows) {
+                dateSet.add(r.dato);
+                if (!byVekt.has(r.vekt_navn)) {
+                    byVekt.set(r.vekt_navn, new Map());
+                }
+                byVekt.get(r.vekt_navn).set(r.dato, r);
+                if (r.standardavvik_prosent != null) {
+                    feilByDate.set(r.dato, r.standardavvik_prosent);
+                }
+            }
+
+            const dates = Array.from(dateSet).sort();
+            const latestDate = dates[dates.length - 1] || null;
+            const prevDate = dates.length >= 2 ? dates[dates.length - 2] : null;
+
+            const stats = [];
+            for (const [vektNavn, dateMap] of byVekt.entries()) {
+                const latestRow = latestDate ? dateMap.get(latestDate) : null;
+                const prevRow = prevDate ? dateMap.get(prevDate) : null;
+                const sisteP = latestRow ? latestRow.prosent_vekt : null;
+                const prevP = prevRow ? prevRow.prosent_vekt : null;
+                const endring = (sisteP != null && prevP != null) ? (sisteP - prevP) : null;
+
+                let minP = null;
+                let maksP = null;
+                let maxAbsP = 0;
+                for (const d of dates) {
+                    const row = dateMap.get(d);
+                    if (!row || row.prosent_vekt == null) continue;
+                    const v = row.prosent_vekt;
+                    if (minP === null || v < minP) minP = v;
+                    if (maksP === null || v > maksP) maksP = v;
+                    if (Math.abs(v) > maxAbsP) maxAbsP = Math.abs(v);
+                }
+
+                stats.push({
+                    vekt_navn: vektNavn,
+                    dateMap,
+                    siste_p: sisteP,
+                    siste_abs: sisteP != null ? Math.abs(sisteP) : -1,
+                    max_abs: maxAbsP,
+                    endring,
+                    min_p: minP,
+                    maks_p: maksP,
+                    grunn_vekt: latestRow ? latestRow.grunn_vekt : null,
+                    antall: latestRow ? latestRow.antall : null,
+                });
+            }
+
+            // Stabil farge per vekt sortert på siste betydning
+            const rankOrder = [...stats].sort((a, b) =>
+                (b.siste_abs - a.siste_abs) || (b.max_abs - a.max_abs) || a.vekt_navn.localeCompare(b.vekt_navn)
+            );
+            state.colorByVekt = new Map();
+            rankOrder.forEach((item, idx) => {
+                state.colorByVekt.set(item.vekt_navn, PALETTE[idx % PALETTE.length]);
+            });
+
+            return { dates, latestDate, prevDate, stats, rankOrder, feilByDate };
+        }
+
+        function applyPreset(preset, rankOrder) {
+            state.preset = preset;
+            state.selected.clear();
+            if (preset === 'top8') {
+                rankOrder.slice(0, 8).forEach(s => state.selected.add(s.vekt_navn));
+            } else if (preset === 'top15') {
+                rankOrder.slice(0, 15).forEach(s => state.selected.add(s.vekt_navn));
+            } else if (preset === 'all') {
+                rankOrder.forEach(s => state.selected.add(s.vekt_navn));
+            }
+        }
+
+        function renderSummary({ dates, latestDate, stats, feilByDate }) {
+            const sumProsent = stats.reduce((acc, s) => acc + (s.siste_p || 0), 0);
+            const sisteFeil = latestDate ? feilByDate.get(latestDate) : null;
+            const forsteFeilDato = dates.find(d => feilByDate.has(d));
+            const forsteFeil = forsteFeilDato ? feilByDate.get(forsteFeilDato) : null;
+
+            let feilHtml = sisteFeil != null ? fmtNum(sisteFeil, 3) : '—';
+            if (sisteFeil != null && forsteFeil != null && dates.length > 1) {
+                const diff = sisteFeil - forsteFeil;
+                const cls = diff <= 0 ? 'change-positive' : 'change-negative';
+                const sign = diff > 0 ? '+' : '';
+                feilHtml += ` <span class="${cls}" style="font-size: 0.85rem;">(${sign}${fmtNum(diff, 3)})</span>`;
+            }
+
+            const grid = document.getElementById('summary-grid');
+            grid.innerHTML = `
+                <div class="info-item">
+                    <div class="info-label">Siste mandag</div>
+                    <div class="info-value">${latestDate || '—'}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Antall mandager</div>
+                    <div class="info-value">${dates.length}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Antall vekter</div>
+                    <div class="info-value">${stats.length}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Sum prosentvekt</div>
+                    <div class="info-value">${sumProsent} %</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Modellfeil (std.avvik)</div>
+                    <div class="info-value">${feilHtml}</div>
+                </div>
+            `;
+        }
+
+        function renderMainChart({ dates, rankOrder }) {
+            const isProsent = state.metrikk === 'prosent_vekt';
+            document.getElementById('chart-title').textContent =
+                isProsent ? 'Prosentvekt (%) over tid' : 'Grunnvekt over tid';
+
+            // Sjekk hvor mange datoer som har grunn_vekt
+            const noteEl = document.getElementById('metric-note');
+            let datoerMedVerdi = dates.length;
+            if (!isProsent) {
+                datoerMedVerdi = dates.filter(d =>
+                    rankOrder.some(s => {
+                        const r = s.dateMap.get(d);
+                        return r && r.grunn_vekt != null;
+                    })
+                ).length;
+                if (datoerMedVerdi <= 1) {
+                    noteEl.textContent =
+                        'Historisk backfill fra vektutregning_tilstand inneholder kun prosentvekt. Grunnvekt logges for alle nye mandags-snapshots fremover.';
+                    noteEl.style.display = 'block';
+                } else {
+                    noteEl.style.display = 'none';
+                }
+            } else {
+                noteEl.style.display = 'none';
+            }
+
+            const valgte = rankOrder.filter(s => state.selected.has(s.vekt_navn));
+            document.getElementById('selected-count').textContent =
+                `Viser ${valgte.length} av ${rankOrder.length} vekter`;
+
+            const datasets = valgte.map(item => {
+                const color = state.colorByVekt.get(item.vekt_navn);
+                return {
+                    label: fmtLabel(item.vekt_navn),
+                    data: dates.map(d => {
+                        const row = item.dateMap.get(d);
+                        return row ? row[state.metrikk] : null;
+                    }),
+                    borderColor: color,
+                    backgroundColor: color,
+                    borderWidth: 2,
+                    pointRadius: datoerMedVerdi <= 2 ? 5 : 2.5,
+                    pointHoverRadius: 5,
+                    tension: 0.15,
+                    spanGaps: true,
+                    fill: false,
+                };
+            });
+
+            const ctx = document.getElementById('vektChart').getContext('2d');
+            if (state.vektChart) {
+                state.vektChart.destroy();
+            }
+
+            state.vektChart = new Chart(ctx, {
+                type: 'line',
+                data: { labels: dates, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: '#e0e0e0',
+                                boxWidth: 12,
+                                padding: 12,
+                                font: { size: 12 },
+                            },
+                        },
+                        tooltip: {
+                            backgroundColor: '#0f172a',
+                            borderColor: '#2a2a4e',
+                            borderWidth: 1,
+                            titleColor: '#e0e0e0',
+                            bodyColor: '#e0e0e0',
+                            callbacks: {
+                                label: ctx => {
+                                    const v = ctx.parsed.y;
+                                    if (v == null) return null;
+                                    return isProsent
+                                        ? ` ${ctx.dataset.label}: ${fmtInt(v)} %`
+                                        : ` ${ctx.dataset.label}: ${fmtNum(v, 3)}`;
+                                },
+                            },
+                        },
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: '#a0a0a0', maxRotation: 45, autoSkip: true },
+                            grid: { color: 'rgba(255,255,255,0.05)' },
+                        },
+                        y: {
+                            ticks: {
+                                color: '#a0a0a0',
+                                callback: v => isProsent ? `${v} %` : fmtNum(v, 2),
+                            },
+                            grid: {
+                                color: ctx => ctx.tick && ctx.tick.value === 0
+                                    ? 'rgba(255,255,255,0.28)'
+                                    : 'rgba(255,255,255,0.06)',
+                            },
+                        },
+                    },
+                },
+            });
+        }
+
+        function renderFeilChart({ dates, feilByDate }) {
+            const values = dates.map(d => feilByDate.has(d) ? feilByDate.get(d) : null);
+            const ctx = document.getElementById('feilChart').getContext('2d');
+            if (state.feilChart) {
+                state.feilChart.destroy();
+            }
+
+            state.feilChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: dates,
+                    datasets: [{
+                        label: 'Standardavvik prosent',
+                        data: values,
+                        borderColor: '#4cc9f0',
+                        backgroundColor: 'rgba(76, 201, 240, 0.12)',
+                        borderWidth: 2,
+                        pointRadius: 3,
+                        pointHoverRadius: 5,
+                        tension: 0.15,
+                        spanGaps: true,
+                        fill: true,
+                    }],
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#0f172a',
+                            borderColor: '#2a2a4e',
+                            borderWidth: 1,
+                            callbacks: {
+                                label: ctx => ctx.parsed.y == null
+                                    ? null
+                                    : ` Standardavvik: ${fmtNum(ctx.parsed.y, 4)}`,
+                            },
+                        },
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: '#a0a0a0', maxRotation: 45, autoSkip: true },
+                            grid: { color: 'rgba(255,255,255,0.05)' },
+                        },
+                        y: {
+                            beginAtZero: true,
+                            ticks: { color: '#a0a0a0', callback: v => fmtNum(v, 2) },
+                            grid: { color: 'rgba(255,255,255,0.06)' },
+                        },
+                    },
+                },
+            });
+        }
+
+        function sortStats(stats) {
+            const col = state.sortCol;
+            const dir = state.sortAsc ? 1 : -1;
+            return [...stats].sort((a, b) => {
+                const av = a[col];
+                const bv = b[col];
+                if (av == null && bv == null) return a.vekt_navn.localeCompare(b.vekt_navn);
+                if (av == null) return 1;
+                if (bv == null) return -1;
+                if (typeof av === 'string') return av.localeCompare(bv) * dir;
+                return (av - bv) * dir || a.vekt_navn.localeCompare(b.vekt_navn);
+            });
+        }
+
+        function renderTable(data) {
+            const tbody = document.getElementById('vekt-table-body');
+            const needle = state.search.trim().toLowerCase();
+            const rows = sortStats(data.stats).filter(s =>
+                !needle || s.vekt_navn.toLowerCase().includes(needle) || fmtLabel(s.vekt_navn).toLowerCase().includes(needle)
+            );
+
+            tbody.innerHTML = '';
+            for (const s of rows) {
+                const tr = document.createElement('tr');
+                const checked = state.selected.has(s.vekt_navn);
+                const color = state.colorByVekt.get(s.vekt_navn);
+
+                let endringHtml = '<span class="muted">—</span>';
+                if (s.endring != null) {
+                    const cls = s.endring > 0 ? 'change-positive' : s.endring < 0 ? 'change-negative' : 'muted';
+                    const sign = s.endring > 0 ? '+' : '';
+                    endringHtml = `<span class="${cls}">${sign}${fmtInt(s.endring)} %</span>`;
+                }
+
+                tr.innerHTML = `
+                    <td><input type="checkbox" class="vekt-checkbox" ${checked ? 'checked' : ''} aria-label="Vis ${s.vekt_navn}"></td>
+                    <td title="${s.vekt_navn}"><span class="color-dot" style="background:${color};"></span>${fmtLabel(s.vekt_navn)}</td>
+                    <td class="number">${s.siste_p != null ? fmtInt(s.siste_p) + ' %' : '—'}</td>
+                    <td class="number">${endringHtml}</td>
+                    <td class="number">${s.min_p != null ? fmtInt(s.min_p) + ' %' : '—'}</td>
+                    <td class="number">${s.maks_p != null ? fmtInt(s.maks_p) + ' %' : '—'}</td>
+                    <td class="number">${fmtNum(s.grunn_vekt, 2)}</td>
+                    <td class="number">${fmtInt(s.antall)}</td>
+                `;
+
+                const toggle = () => {
+                    if (state.selected.has(s.vekt_navn)) {
+                        state.selected.delete(s.vekt_navn);
+                    } else {
+                        state.selected.add(s.vekt_navn);
+                    }
+                    state.preset = null;
+                    syncButtons();
+                    tr.querySelector('input').checked = state.selected.has(s.vekt_navn);
+                    renderMainChart(data);
+                };
+
+                tr.addEventListener('click', e => {
+                    if (e.target.tagName === 'INPUT') {
+                        if (e.target.checked) state.selected.add(s.vekt_navn);
+                        else state.selected.delete(s.vekt_navn);
+                        state.preset = null;
+                        syncButtons();
+                        renderMainChart(data);
+                    } else {
+                        toggle();
+                    }
+                });
+
+                tbody.appendChild(tr);
+            }
+        }
+
+        let currentData = null;
+
+        function refreshView(resetPreset = false) {
+            syncUrl();
+            currentData = getFilteredData();
+            if (resetPreset || state.preset) {
+                applyPreset(state.preset || 'top8', currentData.rankOrder);
+            }
+            syncButtons();
+            renderSummary(currentData);
+            renderMainChart(currentData);
+            renderFeilChart(currentData);
+            renderTable(currentData);
+        }
+
+        async function init() {
+            try {
+                const res = await fetch('data/vektutvikling.json');
+                if (!res.ok) {
+                    throw new Error('Kunne ikke laste data/vektutvikling.json (' + res.status + ').');
+                }
+                const data = await res.json();
+                if (!Array.isArray(data) || data.length === 0) {
+                    throw new Error('Ingen vekthistorikk tilgjengelig ennå.');
+                }
+                state.raw = data;
+
+                const allDates = Array.from(new Set(data.map(r => r.dato))).sort();
+                document.getElementById('last-updated').textContent =
+                    `Oppdatert ${fmtDateLong(allDates[allDates.length - 1])} · ${allDates.length} mandager (${allDates[0]} – ${allDates[allDates.length - 1]})`;
+
+                document.getElementById('loading-indicator').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+
+                document.querySelectorAll('#periode-buttons button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        state.periode = btn.dataset.value;
+                        state.preset = state.preset || 'top8';
+                        refreshView(true);
+                    });
+                });
+
+                document.querySelectorAll('#type-buttons button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        state.selskapstype = btn.dataset.value;
+                        state.preset = state.preset || 'top8';
+                        refreshView(true);
+                    });
+                });
+
+                document.querySelectorAll('#metrikk-buttons button').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        state.metrikk = btn.dataset.value;
+                        syncUrl();
+                        syncButtons();
+                        renderMainChart(currentData);
+                    });
+                });
+
+                document.querySelectorAll('.quick-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        applyPreset(btn.dataset.preset, currentData.rankOrder);
+                        syncButtons();
+                        renderMainChart(currentData);
+                        renderTable(currentData);
+                    });
+                });
+
+                document.getElementById('search-input').addEventListener('input', e => {
+                    state.search = e.target.value;
+                    renderTable(currentData);
+                });
+
+                document.querySelectorAll('th.sortable').forEach(th => {
+                    th.addEventListener('click', () => {
+                        const col = th.dataset.sort;
+                        if (state.sortCol === col) {
+                            state.sortAsc = !state.sortAsc;
+                        } else {
+                            state.sortCol = col;
+                            state.sortAsc = col === 'vekt_navn';
+                        }
+                        renderTable(currentData);
+                    });
+                });
+
+                refreshView(true);
+            } catch (err) {
+                showError(err.message || 'Ukjent feil ved lasting av vekthistorikk.');
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>
