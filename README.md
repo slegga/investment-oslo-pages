@@ -14,6 +14,7 @@ Dashbord som viser portefølje-data fra investment-oslo.
 - `data/portefolje.json` - Portefølgedefinisjoner
 - `data/posisjon.json` - Aksjeposisjoner
 - `data/portefoljeutvikling.json` - Historisk utvikling
+- `data/vektutvikling.json` - Historisk utvikling for modellvekter (vises på `vekter.html`)
 
 ## Oppdatering
 
