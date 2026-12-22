@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spearman-utvikling – Oslo Børs Porteføljer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-color: #1a1a2e;
+            --card-bg: #16213e;
+            --text-light: #e0e0e0;
+            --text-muted: #a0a0a0;
+            --border-color: #2a2a4e;
+            --accent: #4cc9f0;
+            --link: #4cc9f0;
+            --positive: #4ade80;
+            --negative: #f87171;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        .top-links {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--link);
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        .back-link:hover { text-decoration: underline; }
+
+        header {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        h1 {
+            margin: 0 0 0.35rem 0;
+            font-weight: 600;
+            font-size: 2.25rem;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        section {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            margin: 0 0 0.35rem 0;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .section-sub {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin: 0 0 1rem 0;
+        }
+
+        .controls-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .control-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-right: 0.2rem;
+        }
+
+        .btn-group {
+            display: inline-flex;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .btn-group button,
+        .quick-btn {
+            background: transparent;
+            color: var(--text-light);
+            border: none;
+            padding: 0.45rem 0.9rem;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: background 0.15s, color 0.15s;
+        }
+
+        .btn-group button + button {
+            border-left: 1px solid var(--border-color);
+        }
+
+        .btn-group button:hover,
+        .quick-btn:hover {
+            background: rgba(76, 201, 240, 0.12);
+        }
+
+        .btn-group button.active {
+            background: var(--accent);
+            color: #0d1321;
+            font-weight: 600;
+        }
+
+        .quick-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+        }
+
+        .quick-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .quick-btn {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 0.85rem;
+            padding: 0.35rem 0.75rem;
+        }
+
+        .quick-btn.active {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .search-input {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: var(--text-light);
+            padding: 0.4rem 0.75rem;
+            font-size: 0.9rem;
+            min-width: 200px;
+        }
+        .search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item {
+            background: var(--card-bg);
+            padding: 0.9rem 1.1rem;
+            border-radius: 8px;
+        }
+
+        .info-label {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .info-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .info-sub {
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            margin-top: 0.15rem;
+        }
+
+        .chart-container {
+            height: 450px;
+            position: relative;
+        }
+
+        .chart-container-bar {
+            height: 420px;
+            position: relative;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 0.6rem 0.5rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+            white-space: nowrap;
+        }
+
+        th {
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            user-select: none;
+        }
+
+        th.sortable {
+            cursor: pointer;
+        }
+        th.sortable:hover {
+            color: var(--text-light);
+        }
+
+        td.number, th.number {
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+
+        tbody tr {
+            cursor: pointer;
+            transition: background 0.12s;
+        }
+        tbody tr:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .color-dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 0.5rem;
+            vertical-align: middle;
+        }
+
+        .pos { color: var(--positive); }
+        .neg { color: var(--negative); }
+        .muted { color: var(--text-muted); }
+
+        input[type="checkbox"] {
+            accent-color: var(--accent);
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+            vertical-align: middle;
+        }
+
+        .loading, .error-message {
+            text-align: center;
+            padding: 2rem;
+            background: var(--card-bg);
+            border-radius: 8px;
+        }
+
+        .error-message {
+            color: var(--negative);
+            border: 1px solid var(--negative);
+            display: none;
+        }
+
+        @media (max-width: 700px) {
+            h1 { font-size: 1.65rem; }
+            .chart-container { height: 340px; }
+            .chart-container-bar { height: 380px; }
+            .controls-bar { gap: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-links">
+            <a class="back-link" href="index.html">← Tilbake til porteføljeoversikt</a>
+            <a class="back-link" href="vekter.html">Vektutvikling →</a>
+        </div>
+
+        <header>
+            <h1>Spearman-utvikling over tid</h1>
+            <div id="last-updated" class="last-updated">Laster data...</div>
+        </header>
+
+        <div id="error-container" class="error-message"></div>
+        <div id="loading-indicator" class="loading">Laster Spearman-data...</div>
+
+        <div id="content" style="display: none;">
+            <div class="controls-bar">
+                <div class="control-group">
+                    <span class="control-label">Rapport</span>
+                    <div class="btn-group" id="periode-group">
+                        <button data-value="kvartal" class="active">Kvartal</button>
+                        <button data-value="år">År</button>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <span class="control-label">Horisont</span>
+                    <div class="btn-group" id="horisont-group">
+                        <button data-value="90" class="active">90 dager</button>
+                        <button data-value="30">30 dager</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-grid" id="summary-grid"></div>
+
+            <section>
+                <h2 id="main-chart-title">Tverrsnitts-Spearman over tid</h2>
+                <p class="section-sub" id="main-chart-sub">
+                    Hvert punkt viser Spearman-rangkorrelasjon mellom (parameter / mcap) på evalueringsdatoen og faktisk totalavkastning (kurs + utbytte + splitt) over valgt horisont. Kun rapporter publisert på eller før dato inngår.
+                </p>
+                <div class="quick-bar">
+                    <div class="quick-buttons" id="quick-buttons">
+                        <button class="quick-btn" data-preset="top6">Topp 6 |snitt|</button>
+                        <button class="quick-btn" data-preset="top10">Topp 10 |snitt|</button>
+                        <button class="quick-btn" data-preset="positive">Positive snitt</button>
+                        <button class="quick-btn" data-preset="negative">Negative snitt</button>
+                        <button class="quick-btn" data-preset="all">Alle</button>
+                        <button class="quick-btn" data-preset="none">Ingen</button>
+                    </div>
+                    <input type="search" id="search-input" class="search-input" placeholder="Filtrer parameter...">
+                </div>
+                <div class="chart-container">
+                    <canvas id="spearmanChart"></canvas>
+                </div>
+            </section>
+
+            <section>
+                <h2>Gjennomsnittlig Spearman over hele perioden</h2>
+                <p class="section-sub">
+                    Snitt av ukentlige Spearman-verdier per parameter. Høy positiv verdi betyr at høyere parameter/mcap har gitt høyere fremtidig avkastning; negativ verdi betyr motsatt sammenheng.
+                </p>
+                <div class="chart-container-bar">
+                    <canvas id="avgBarChart"></canvas>
+                </div>
+            </section>
+
+            <section>
+                <h2>Parametertabell</h2>
+                <p class="section-sub">
+                    Klikk på en rad eller avkrysningsboks for å slå linjen av/på i tidsseriegrafen. Klikk på kolonneoverskrifter for å sortere.
+                </p>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 32px;"></th>
+                                <th class="sortable" data-sort="parameter">Parameter</th>
+                                <th class="number sortable" data-sort="snitt">Snitt</th>
+                                <th class="number sortable" data-sort="siste">Siste</th>
+                                <th class="number sortable" data-sort="andelPos">Andel &gt; 0</th>
+                                <th class="number sortable" data-sort="min">Min</th>
+                                <th class="number sortable" data-sort="maks">Maks</th>
+                                <th class="number sortable" data-sort="uker">Uker</th>
+                                <th class="number sortable" data-sort="snittN">Snitt n</th>
+                            </tr>
+                        </thead>
+                        <tbody id="param-table-body"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        const PALETTE = [
+            '#4cc9f0', '#f72585', '#4ade80', '#facc15', '#a78bfa',
+            '#fb923c', '#38bdf8', '#f87171', '#2dd4bf', '#e879f9',
+            '#84cc16', '#f472b6', '#60a5fa', '#fbbf24', '#34d399',
+            '#c084fc'
+        ];
+
+        const state = {
+            raw: [],
+            periode: 'kvartal',
+            horisont: 90,
+            selected: new Set(),
+            search: '',
+            sortKey: 'absSnitt',
+            sortDir: 'desc',
+            lineChart: null,
+            barChart: null,
+            colorMap: new Map()
+        };
+
+        function readUrlParams() {
+            const p = new URLSearchParams(window.location.search);
+            const periode = p.get('periode');
+            if (periode === 'kvartal' || periode === 'år') state.periode = periode;
+            const horisont = parseInt(p.get('horisont'), 10);
+            if (horisont === 30 || horisont === 90) state.horisont = horisont;
+        }
+
+        function writeUrlParams() {
+            const p = new URLSearchParams();
+            p.set('periode', state.periode);
+            p.set('horisont', String(state.horisont));
+            window.history.replaceState(null, '', `${window.location.pathname}?${p.toString()}`);
+        }
+
+        function fmtSigned(v, dec = 3) {
+            if (v === null || v === undefined || Number.isNaN(v)) return '–';
+            const prefix = v > 0 ? '+' : '';
+            return `${prefix}${v.toFixed(dec)}`;
+        }
+
+        function fmtPct(v) {
+            if (v === null || v === undefined || Number.isNaN(v)) return '–';
+            return `${Math.round(v * 100)} %`;
+        }
+
+        function signClass(v) {
+            if (v > 0.0005) return 'pos';
+            if (v < -0.0005) return 'neg';
+            return 'muted';
+        }
+
+        function getFilteredSlice() {
+            return state.raw.filter(
+                r => r.periode_rapport === state.periode && Number(r.horisont_dager) === state.horisont
+            );
+        }
+
+        function computeStats(rows) {
+            const dates = Array.from(new Set(rows.map(r => r.dato))).sort();
+            const byParam = new Map();
+            for (const r of rows) {
+                if (!byParam.has(r.parameter)) byParam.set(r.parameter, []);
+                byParam.get(r.parameter).push(r);
+            }
+
+            const stats = [];
+            for (const [parameter, list] of byParam.entries()) {
+                list.sort((a, b) => a.dato.localeCompare(b.dato));
+                const vals = list.map(x => Number(x.spearman));
+                const ns = list.map(x => Number(x.antall));
+                const snitt = vals.reduce((a, b) => a + b, 0) / vals.length;
+                const sisteRad = list[list.length - 1];
+                const posCount = vals.filter(v => v > 0).length;
+                const andelPos = posCount / vals.length;
+                const stabilitet = Math.max(andelPos, 1 - andelPos);
+                stats.push({
+                    parameter,
+                    snitt,
+                    absSnitt: Math.abs(snitt),
+                    siste: Number(sisteRad.spearman),
+                    sisteDato: sisteRad.dato,
+                    min: Math.min(...vals),
+                    maks: Math.max(...vals),
+                    andelPos,
+                    stabilitet,
+                    uker: list.length,
+                    snittN: ns.reduce((a, b) => a + b, 0) / ns.length,
+                    byDate: new Map(list.map(x => [x.dato, x]))
+                });
+            }
+
+            stats.sort((a, b) => b.absSnitt - a.absSnitt);
+            state.colorMap.clear();
+            stats.forEach((s, i) => state.colorMap.set(s.parameter, PALETTE[i % PALETTE.length]));
+            return { dates, stats };
+        }
+
+        function applyPreset(preset, stats) {
+            state.selected.clear();
+            if (preset === 'top6') {
+                stats.slice(0, 6).forEach(s => state.selected.add(s.parameter));
+            } else if (preset === 'top10') {
+                stats.slice(0, 10).forEach(s => state.selected.add(s.parameter));
+            } else if (preset === 'positive') {
+                stats.filter(s => s.snitt > 0).forEach(s => state.selected.add(s.parameter));
+            } else if (preset === 'negative') {
+                stats.filter(s => s.snitt < 0).forEach(s => state.selected.add(s.parameter));
+            } else if (preset === 'all') {
+                stats.forEach(s => state.selected.add(s.parameter));
+            }
+        }
+
+        function renderSummary(dates, stats) {
+            const grid = document.getElementById('summary-grid');
+            if (!dates.length || !stats.length) {
+                grid.innerHTML = '<div class="info-item"><div class="info-label">Status</div><div class="info-value">Ingen data</div></div>';
+                return;
+            }
+            const sisteDato = dates[dates.length - 1];
+            const foersteDato = dates[0];
+            const bestPos = stats.reduce((a, b) => (b.snitt > a.snitt ? b : a), stats[0]);
+            const bestNeg = stats.reduce((a, b) => (b.snitt < a.snitt ? b : a), stats[0]);
+            const halvpart = Math.max(1, Math.floor(dates.length * 0.5));
+            const bred = stats.filter(s => s.uker >= halvpart);
+            const mestStabil = (bred.length ? bred : stats).reduce(
+                (a, b) => (b.stabilitet > a.stabilitet || (b.stabilitet === a.stabilitet && b.absSnitt > a.absSnitt) ? b : a),
+                (bred.length ? bred : stats)[0]
+            );
+            const stabilRetning = mestStabil.snitt >= 0 ? 'positiv' : 'negativ';
+
+            grid.innerHTML = `
+                <div class="info-item">
+                    <div class="info-label">Siste evalueringsdato</div>
+                    <div class="info-value">${sisteDato}</div>
+                    <div class="info-sub">${dates.length} uker (${foersteDato} – ${sisteDato})</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Sterkeste positive snitt</div>
+                    <div class="info-value pos">${fmtSigned(bestPos.snitt)}</div>
+                    <div class="info-sub">${bestPos.parameter} (n≈${Math.round(bestPos.snittN)})</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Sterkeste negative snitt</div>
+                    <div class="info-value neg">${fmtSigned(bestNeg.snitt)}</div>
+                    <div class="info-sub">${bestNeg.parameter} (n≈${Math.round(bestNeg.snittN)})</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Mest stabilt fortegn</div>
+                    <div class="info-value">${fmtPct(mestStabil.stabilitet)} ${stabilRetning}</div>
+                    <div class="info-sub">${mestStabil.parameter} (${fmtSigned(mestStabil.snitt)})</div>
+                </div>
+            `;
+        }
+
+        function renderLineChart(dates, stats) {
+            const ctx = document.getElementById('spearmanChart').getContext('2d');
+            const datasets = stats
+                .filter(s => state.selected.has(s.parameter))
+                .map(s => {
+                    const color = state.colorMap.get(s.parameter);
+                    return {
+                        label: s.parameter,
+                        data: dates.map(d => {
+                            const rad = s.byDate.get(d);
+                            return rad ? Number(rad.spearman) : null;
+                        }),
+                        borderColor: color,
+                        backgroundColor: color,
+                        borderWidth: 2,
+                        pointRadius: dates.length > 40 ? 1.5 : 3,
+                        pointHoverRadius: 5,
+                        tension: 0.15,
+                        spanGaps: true
+                    };
+                });
+
+            const zeroLinePlugin = {
+                id: 'zeroLine',
+                beforeDatasetsDraw(chart) {
+                    const { ctx, chartArea, scales } = chart;
+                    if (!chartArea || !scales.y) return;
+                    const y0 = scales.y.getPixelForValue(0);
+                    if (y0 < chartArea.top || y0 > chartArea.bottom) return;
+                    ctx.save();
+                    ctx.strokeStyle = 'rgba(224, 224, 224, 0.45)';
+                    ctx.lineWidth = 1.5;
+                    ctx.setLineDash([5, 5]);
+                    ctx.beginPath();
+                    ctx.moveTo(chartArea.left, y0);
+                    ctx.lineTo(chartArea.right, y0);
+                    ctx.stroke();
+                    ctx.restore();
+                }
+            };
+
+            if (state.lineChart) state.lineChart.destroy();
+            state.lineChart = new Chart(ctx, {
+                type: 'line',
+                data: { labels: dates, datasets },
+                plugins: [zeroLinePlugin],
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: { color: '#e0e0e0', boxWidth: 12, padding: 12 }
+                        },
+                        tooltip: {
+                            backgroundColor: '#0d1321',
+                            borderColor: '#2a2a4e',
+                            borderWidth: 1,
+                            titleColor: '#e0e0e0',
+                            bodyColor: '#e0e0e0',
+                            callbacks: {
+                                label(ctx) {
+                                    const param = ctx.dataset.label;
+                                    const dato = ctx.label;
+                                    const s = stats.find(x => x.parameter === param);
+                                    const rad = s ? s.byDate.get(dato) : null;
+                                    const nTxt = rad ? ` (n=${rad.antall})` : '';
+                                    return ` ${param}: ${fmtSigned(ctx.parsed.y)}${nTxt}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: '#a0a0a0', maxTicksLimit: 12 },
+                            grid: { color: 'rgba(255, 255, 255, 0.05)' }
+                        },
+                        y: {
+                            ticks: {
+                                color: '#a0a0a0',
+                                callback: v => fmtSigned(v, 2)
+                            },
+                            grid: { color: 'rgba(255, 255, 255, 0.06)' }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderAvgBarChart(stats) {
+            const ctx = document.getElementById('avgBarChart').getContext('2d');
+            const ordered = [...stats].sort((a, b) => b.snitt - a.snitt);
+            if (state.barChart) state.barChart.destroy();
+            state.barChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ordered.map(s => s.parameter),
+                    datasets: [{
+                        label: 'Snitt Spearman',
+                        data: ordered.map(s => Number(s.snitt.toFixed(4))),
+                        backgroundColor: ordered.map(s =>
+                            s.snitt >= 0 ? 'rgba(74, 222, 128, 0.75)' : 'rgba(248, 113, 113, 0.75)'
+                        ),
+                        borderColor: ordered.map(s => (s.snitt >= 0 ? '#4ade80' : '#f87171')),
+                        borderWidth: 1,
+                        borderRadius: 3
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#0d1321',
+                            borderColor: '#2a2a4e',
+                            borderWidth: 1,
+                            callbacks: {
+                                label(ctx) {
+                                    const s = ordered[ctx.dataIndex];
+                                    return [
+                                        ` Snitt: ${fmtSigned(s.snitt)}`,
+                                        ` Min / Maks: ${fmtSigned(s.min)} / ${fmtSigned(s.maks)}`,
+                                        ` Andel > 0: ${fmtPct(s.andelPos)} (${s.uker} uker)`,
+                                        ` Snitt n: ${Math.round(s.snittN)} selskaper`
+                                    ];
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: '#a0a0a0', callback: v => fmtSigned(v, 2) },
+                            grid: { color: 'rgba(255, 255, 255, 0.06)' }
+                        },
+                        y: {
+                            ticks: { color: '#e0e0e0', font: { size: 12 } },
+                            grid: { display: false }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderTable(dates, stats) {
+            const tbody = document.getElementById('param-table-body');
+            const q = state.search.trim().toLowerCase();
+            const filtered = stats.filter(s => !q || s.parameter.toLowerCase().includes(q));
+            const dir = state.sortDir === 'asc' ? 1 : -1;
+
+            filtered.sort((a, b) => {
+                if (state.sortKey === 'parameter') {
+                    return a.parameter.localeCompare(b.parameter, 'no') * dir;
+                }
+                return (a[state.sortKey] - b[state.sortKey]) * dir;
+            });
+
+            tbody.innerHTML = '';
+            for (const s of filtered) {
+                const tr = document.createElement('tr');
+                const checked = state.selected.has(s.parameter);
+                const color = state.colorMap.get(s.parameter);
+                tr.innerHTML = `
+                    <td><input type="checkbox" ${checked ? 'checked' : ''} aria-label="Velg ${s.parameter}"></td>
+                    <td><span class="color-dot" style="background:${color};"></span>${s.parameter}</td>
+                    <td class="number ${signClass(s.snitt)}">${fmtSigned(s.snitt)}</td>
+                    <td class="number ${signClass(s.siste)}">${fmtSigned(s.siste)}</td>
+                    <td class="number">${fmtPct(s.andelPos)}</td>
+                    <td class="number ${signClass(s.min)}">${fmtSigned(s.min)}</td>
+                    <td class="number ${signClass(s.maks)}">${fmtSigned(s.maks)}</td>
+                    <td class="number">${s.uker}</td>
+                    <td class="number">${Math.round(s.snittN)}</td>
+                `;
+                tr.addEventListener('click', (ev) => {
+                    if (state.selected.has(s.parameter)) {
+                        state.selected.delete(s.parameter);
+                    } else {
+                        state.selected.add(s.parameter);
+                    }
+                    if (ev.target.tagName !== 'INPUT') {
+                        tr.querySelector('input').checked = state.selected.has(s.parameter);
+                    }
+                    renderLineChart(dates, stats);
+                });
+                tbody.appendChild(tr);
+            }
+        }
+
+        function renderAll(resetPreset = false) {
+            const rows = getFilteredSlice();
+            const { dates, stats } = computeStats(rows);
+            if (resetPreset) {
+                applyPreset('top6', stats);
+            } else {
+                const valid = new Set(stats.map(s => s.parameter));
+                for (const p of Array.from(state.selected)) {
+                    if (!valid.has(p)) state.selected.delete(p);
+                }
+                if (state.selected.size === 0 && stats.length) {
+                    applyPreset('top6', stats);
+                }
+            }
+
+            const rapportTekst = state.periode === 'kvartal' ? 'Kvartalsrapport' : 'Årsregnskap';
+            document.getElementById('main-chart-title').textContent =
+                `Tverrsnitts-Spearman over tid – ${rapportTekst} (${state.horisont} dagers horisont)`;
+
+            renderSummary(dates, stats);
+            renderLineChart(dates, stats);
+            renderAvgBarChart(stats);
+            renderTable(dates, stats);
+            return { dates, stats };
+        }
+
+        function syncToggleButtons() {
+            document.querySelectorAll('#periode-group button').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.value === state.periode);
+            });
+            document.querySelectorAll('#horisont-group button').forEach(btn => {
+                btn.classList.toggle('active', Number(btn.dataset.value) === state.horisont);
+            });
+        }
+
+        function wireEvents() {
+            document.querySelectorAll('#periode-group button').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.periode = btn.dataset.value;
+                    syncToggleButtons();
+                    writeUrlParams();
+                    renderAll(true);
+                });
+            });
+
+            document.querySelectorAll('#horisont-group button').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.horisont = Number(btn.dataset.value);
+                    syncToggleButtons();
+                    writeUrlParams();
+                    renderAll(true);
+                });
+            });
+
+            document.querySelectorAll('#quick-buttons button').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const { dates, stats } = computeStats(getFilteredSlice());
+                    applyPreset(btn.dataset.preset, stats);
+                    renderLineChart(dates, stats);
+                    renderTable(dates, stats);
+                });
+            });
+
+            document.getElementById('search-input').addEventListener('input', (ev) => {
+                state.search = ev.target.value;
+                const { dates, stats } = computeStats(getFilteredSlice());
+                renderTable(dates, stats);
+            });
+
+            document.querySelectorAll('th.sortable').forEach(th => {
+                th.addEventListener('click', () => {
+                    const key = th.dataset.sort;
+                    if (state.sortKey === key) {
+                        state.sortDir = state.sortDir === 'desc' ? 'asc' : 'desc';
+                    } else {
+                        state.sortKey = key;
+                        state.sortDir = key === 'parameter' ? 'asc' : 'desc';
+                    }
+                    const { dates, stats } = computeStats(getFilteredSlice());
+                    renderTable(dates, stats);
+                });
+            });
+        }
+
+        async function init() {
+            readUrlParams();
+            syncToggleButtons();
+            wireEvents();
+
+            try {
+                const res = await fetch('data/spearmanutvikling.json');
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                if (!Array.isArray(data) || data.length === 0) {
+                    throw new Error('Ingen Spearman-data tilgjengelig ennå.');
+                }
+                state.raw = data;
+                const alleDatoer = Array.from(new Set(data.map(r => r.dato))).sort();
+                document.getElementById('last-updated').textContent =
+                    `Data fra ${alleDatoer[0]} til ${alleDatoer[alleDatoer.length - 1]} (${data.length.toLocaleString('no-NO')} målepunkter)`;
+
+                document.getElementById('loading-indicator').style.display = 'none';
+                document.getElementById('content').style.display = 'block';
+                renderAll(true);
+            } catch (err) {
+                document.getElementById('loading-indicator').style.display = 'none';
+                const errEl = document.getElementById('error-container');
+                errEl.style.display = 'block';
+                errEl.textContent = `Kunne ikke laste data/spearmanutvikling.json: ${err.message}`;
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>
