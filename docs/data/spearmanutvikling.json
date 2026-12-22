@@ -13137,6 +13137,134 @@
   },
   {
     "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "bokfoert_egenkapital/mcap",
+    "spearman": -0.258231,
+    "antall": 95
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "bruttoresultat/mcap",
+    "spearman": -0.176736,
+    "antall": 22
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "driftsmidler/mcap",
+    "spearman": -0.17901,
+    "antall": 90
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "driftsresultat/mcap",
+    "spearman": 0.241983,
+    "antall": 86
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "ebitda/mcap",
+    "spearman": 0.039456,
+    "antall": 72
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "eiendeler/mcap",
+    "spearman": -0.244093,
+    "antall": 95
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "gjeld/mcap",
+    "spearman": -0.204794,
+    "antall": 91
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "kapitalutgifter/mcap",
+    "spearman": 0.241758,
+    "antall": 13
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "kontanter/mcap",
+    "spearman": -0.220008,
+    "antall": 96
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "kontantstroem_drift/mcap",
+    "spearman": 0.11835,
+    "antall": 75
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "kontantstroem_finansiering/mcap",
+    "spearman": -0.117482,
+    "antall": 74
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "kontantstroem_investering/mcap",
+    "spearman": 0.124738,
+    "antall": 73
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "netto_gjeld/mcap",
+    "spearman": 0.648485,
+    "antall": 10
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "omsetning/mcap",
+    "spearman": -0.043285,
+    "antall": 86
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "overskudd/mcap",
+    "spearman": 0.261974,
+    "antall": 87
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "kvartal",
+    "horisont_dager": 90,
+    "parameter": "utbytte_siste_365d/mcap",
+    "spearman": 0.125075,
+    "antall": 96
+  },
+  {
+    "dato": "2026-09-21",
     "periode_rapport": "år",
     "horisont_dager": 30,
     "parameter": "bokfoert_egenkapital/mcap",
@@ -13246,6 +13374,118 @@
     "parameter": "utbytte_siste_365d/mcap",
     "spearman": 0.03871,
     "antall": 243
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "bokfoert_egenkapital/mcap",
+    "spearman": -0.043574,
+    "antall": 229
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "driftsmidler/mcap",
+    "spearman": -0.033712,
+    "antall": 221
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "driftsresultat/mcap",
+    "spearman": 0.29167,
+    "antall": 230
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "eiendeler/mcap",
+    "spearman": -0.063445,
+    "antall": 230
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "gjeld/mcap",
+    "spearman": -0.05202,
+    "antall": 227
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "goodwill/mcap",
+    "spearman": 0.037634,
+    "antall": 91
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "kontanter/mcap",
+    "spearman": -0.15555,
+    "antall": 163
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "loennskostnad/mcap",
+    "spearman": -0.103699,
+    "antall": 142
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "netto_finans/mcap",
+    "spearman": 0.053092,
+    "antall": 230
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "omloepsmidler/mcap",
+    "spearman": -0.088985,
+    "antall": 229
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "omsetning/mcap",
+    "spearman": 0.017581,
+    "antall": 150
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "overskudd/mcap",
+    "spearman": 0.323561,
+    "antall": 235
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "totalresultat/mcap",
+    "spearman": 0.300772,
+    "antall": 136
+  },
+  {
+    "dato": "2026-09-21",
+    "periode_rapport": "år",
+    "horisont_dager": 90,
+    "parameter": "utbytte_siste_365d/mcap",
+    "spearman": 0.158566,
+    "antall": 235
   },
   {
     "dato": "2026-09-28",
@@ -15076,7 +15316,7 @@
     "periode_rapport": "år",
     "horisont_dager": 30,
     "parameter": "driftsresultat/mcap",
-    "spearman": 0.194937,
+    "spearman": 0.19499,
     "antall": 236
   },
   {
@@ -15124,7 +15364,7 @@
     "periode_rapport": "år",
     "horisont_dager": 30,
     "parameter": "netto_finans/mcap",
-    "spearman": 0.025755,
+    "spearman": 0.025789,
     "antall": 236
   },
   {
@@ -15148,7 +15388,7 @@
     "periode_rapport": "år",
     "horisont_dager": 30,
     "parameter": "overskudd/mcap",
-    "spearman": 0.238133,
+    "spearman": 0.238205,
     "antall": 240
   },
   {

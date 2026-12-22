@@ -14551,5 +14551,167 @@
     "kjopssum": 96003.23,
     "kommentar": null,
     "kilde": "verdi"
+  },
+  {
+    "id": 1381,
+    "portefolje_id": 1,
+    "porteføljenavn": "Størst",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 92871.19,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1382,
+    "portefolje_id": 2,
+    "porteføljenavn": "overvurdert år",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 92234.144,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1383,
+    "portefolje_id": 3,
+    "porteføljenavn": "undervurdert år",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 77734.5514,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1384,
+    "portefolje_id": 4,
+    "porteføljenavn": "overvurdert kvartal",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 108297.354,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1385,
+    "portefolje_id": 5,
+    "porteføljenavn": "undervurdert kvartal",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 59503.85800000001,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1386,
+    "portefolje_id": 6,
+    "porteføljenavn": "overvurdertvurdert log år",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 76221.627,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1387,
+    "portefolje_id": 7,
+    "porteføljenavn": "undervurdertvurdert log år",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 86101.01,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1388,
+    "portefolje_id": 8,
+    "porteføljenavn": "undervurdert år trygg",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 99480.01000000001,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1389,
+    "portefolje_id": 9,
+    "porteføljenavn": "mcap/drift trygg",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 102943.261,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": null,
+    "portefolje_id": 10,
+    "porteføljenavn": "overvurdert år bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 85661.47,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 11,
+    "porteføljenavn": "undervurdert år bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 70387.46,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 12,
+    "porteføljenavn": "overvurdert kvartal bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 97013.72,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 13,
+    "porteføljenavn": "undervurdert kvartal bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 64760.02,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 14,
+    "porteføljenavn": "overvurdertvurdert log år bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 82145.61,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 15,
+    "porteføljenavn": "undervurdertvurdert log år bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 72920.77,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 16,
+    "porteføljenavn": "undervurdert år trygg bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 92296.93,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 17,
+    "porteføljenavn": "mcap/drift trygg bytt4",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 96669.36,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": 1390,
+    "portefolje_id": 18,
+    "porteføljenavn": "kvartal lønnsom vekst",
+    "kjopsdato": "2026-12-21",
+    "kjopssum": 85531.44634313726,
+    "kommentar": null,
+    "kilde": "rebalansering"
   }
 ]

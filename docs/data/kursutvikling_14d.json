@@ -2,14 +2,6 @@
   {
     "ticker": "5PG",
     "navn": "5th Planet Games",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.59,
-    "mcap": 158638374.0,
-    "turnover": 167281.318
-  },
-  {
-    "ticker": "5PG",
-    "navn": "5th Planet Games",
     "dato": "2026-12-02",
     "aksjeverdi": 0.518,
     "mcap": 166733115.0,
@@ -112,12 +104,12 @@
     "turnover": 103857.065
   },
   {
-    "ticker": "ACR",
-    "navn": "Axactor",
-    "dato": "2026-12-01",
-    "aksjeverdi": 4.44,
-    "mcap": 3577193901.0,
-    "turnover": 1945698.84
+    "ticker": "5PG",
+    "navn": "5th Planet Games",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.461,
+    "mcap": 148386035.0,
+    "turnover": 428850.53
   },
   {
     "ticker": "ACR",
@@ -224,12 +216,12 @@
     "turnover": 1884474.935
   },
   {
-    "ticker": "AKRBP",
-    "navn": "Aker BP",
-    "dato": "2026-12-01",
-    "aksjeverdi": 320.0,
-    "mcap": 202247107200.0,
-    "turnover": 340555181.9
+    "ticker": "ACR",
+    "navn": "Axactor",
+    "dato": "2026-12-21",
+    "aksjeverdi": 4.3,
+    "mcap": 3464399499.0,
+    "turnover": 1960176.225
   },
   {
     "ticker": "AKRBP",
@@ -336,12 +328,12 @@
     "turnover": 788895976.6
   },
   {
-    "ticker": "AKSO",
-    "navn": "Aker Solutions",
-    "dato": "2026-12-01",
-    "aksjeverdi": 36.74,
-    "mcap": 18082218850.0,
-    "turnover": 11959924.52
+    "ticker": "AKRBP",
+    "navn": "Aker BP",
+    "dato": "2026-12-21",
+    "aksjeverdi": 309.0,
+    "mcap": 195294862890.0,
+    "turnover": 253275658.9
   },
   {
     "ticker": "AKSO",
@@ -448,12 +440,12 @@
     "turnover": 27565555.14
   },
   {
-    "ticker": "ARCH",
-    "navn": "Archer",
-    "dato": "2026-12-01",
-    "aksjeverdi": 17.36,
-    "mcap": 1729304300.0,
-    "turnover": 17412728.14
+    "ticker": "AKSO",
+    "navn": "Aker Solutions",
+    "dato": "2026-12-21",
+    "aksjeverdi": 37.26,
+    "mcap": 18338145736.0,
+    "turnover": 9203755.22
   },
   {
     "ticker": "ARCH",
@@ -560,12 +552,12 @@
     "turnover": 1924756.1
   },
   {
-    "ticker": "ARR",
-    "navn": "Arribatec Group",
-    "dato": "2026-12-01",
-    "aksjeverdi": 4.69,
-    "mcap": 314129990.0,
-    "turnover": 1484815.43
+    "ticker": "ARCH",
+    "navn": "Archer",
+    "dato": "2026-12-21",
+    "aksjeverdi": 17.02,
+    "mcap": 1695435437.0,
+    "turnover": 2244220.62
   },
   {
     "ticker": "ARR",
@@ -672,12 +664,12 @@
     "turnover": 879558.02
   },
   {
-    "ticker": "BONHR",
-    "navn": "Bonheur",
-    "dato": "2026-12-01",
-    "aksjeverdi": 291.0,
-    "mcap": 12376780863.0,
-    "turnover": 5691395.57
+    "ticker": "ARR",
+    "navn": "Arribatec Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 5.8,
+    "mcap": 388476321.0,
+    "turnover": 1906288.86
   },
   {
     "ticker": "BONHR",
@@ -784,12 +776,12 @@
     "turnover": 32589555.0
   },
   {
-    "ticker": "CAPSL",
-    "navn": "Capsol Technologies",
-    "dato": "2026-12-01",
-    "aksjeverdi": 4.0,
-    "mcap": 300193592.0,
-    "turnover": 260706.35
+    "ticker": "BONHR",
+    "navn": "Bonheur",
+    "dato": "2026-12-21",
+    "aksjeverdi": 289.0,
+    "mcap": 12291717077.0,
+    "turnover": 14591838.5
   },
   {
     "ticker": "CAPSL",
@@ -896,12 +888,124 @@
     "turnover": 53195.16
   },
   {
-    "ticker": "CODE",
-    "navn": "CodeLab Capital",
-    "dato": "2026-11-30",
-    "aksjeverdi": 4.79,
-    "mcap": 175240550.0,
-    "turnover": 5406.63
+    "ticker": "CAPSL",
+    "navn": "Capsol Technologies",
+    "dato": "2026-12-21",
+    "aksjeverdi": 4.16,
+    "mcap": 312201336.0,
+    "turnover": 9733.09
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-02",
+    "aksjeverdi": 180.6,
+    "mcap": 57065563048.0,
+    "turnover": 40567968.6
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-03",
+    "aksjeverdi": 181.6,
+    "mcap": 57381540695.0,
+    "turnover": 63318070.2
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-04",
+    "aksjeverdi": 184.4,
+    "mcap": 58266278107.0,
+    "turnover": 63372064.6
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-07",
+    "aksjeverdi": 189.0,
+    "mcap": 59719775283.0,
+    "turnover": 60024419.4
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-08",
+    "aksjeverdi": 187.0,
+    "mcap": 59087819989.0,
+    "turnover": 66493648.2
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-09",
+    "aksjeverdi": 191.0,
+    "mcap": 60351730577.0,
+    "turnover": 58338963.4
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-10",
+    "aksjeverdi": 188.4,
+    "mcap": 59530188695.0,
+    "turnover": 44710934.2
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-11",
+    "aksjeverdi": 181.8,
+    "mcap": 57444736225.0,
+    "turnover": 45124747.2
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-14",
+    "aksjeverdi": 182.4,
+    "mcap": 57634322813.0,
+    "turnover": 44884718.4
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-15",
+    "aksjeverdi": 180.2,
+    "mcap": 56939171989.0,
+    "turnover": 51580761.2
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-16",
+    "aksjeverdi": 179.6,
+    "mcap": 56749585401.0,
+    "turnover": 35469872.0
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-17",
+    "aksjeverdi": 188.4,
+    "mcap": 59530188695.0,
+    "turnover": 44622684.0
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-18",
+    "aksjeverdi": 191.6,
+    "mcap": 60541317165.0,
+    "turnover": 48763847.0
+  },
+  {
+    "ticker": "CMBTO",
+    "navn": "CMB.TECH NV",
+    "dato": "2026-12-21",
+    "aksjeverdi": 198.6,
+    "mcap": 62753160694.0,
+    "turnover": 54340718.4
   },
   {
     "ticker": "CODE",
@@ -1008,12 +1112,12 @@
     "turnover": 54776.34
   },
   {
-    "ticker": "CRNA",
-    "navn": "Circio Holding",
-    "dato": "2026-12-01",
-    "aksjeverdi": 8.33,
-    "mcap": 2428135940.0,
-    "turnover": 54731307.95
+    "ticker": "CODE",
+    "navn": "CodeLab Capital",
+    "dato": "2026-12-21",
+    "aksjeverdi": 4.3,
+    "mcap": 157314064.0,
+    "turnover": 223.77
   },
   {
     "ticker": "CRNA",
@@ -1120,12 +1224,12 @@
     "turnover": 37101925.95
   },
   {
-    "ticker": "DFENS",
-    "navn": "Fjord Defence Group",
-    "dato": "2026-12-01",
-    "aksjeverdi": 13.4,
-    "mcap": 1566326402.0,
-    "turnover": 9550985.9
+    "ticker": "CRNA",
+    "navn": "Circio Holding",
+    "dato": "2026-12-21",
+    "aksjeverdi": 9.08,
+    "mcap": 2646755623.0,
+    "turnover": 26790105.52
   },
   {
     "ticker": "DFENS",
@@ -1232,12 +1336,12 @@
     "turnover": 17513330.95
   },
   {
-    "ticker": "DNB",
-    "navn": "DNB Bank",
-    "dato": "2026-12-01",
-    "aksjeverdi": 327.6,
-    "mcap": 471961809446.0,
-    "turnover": 487463037.5
+    "ticker": "DFENS",
+    "navn": "Fjord Defence Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 18.05,
+    "mcap": 2109865042.0,
+    "turnover": 25507899.73
   },
   {
     "ticker": "DNB",
@@ -1344,124 +1448,124 @@
     "turnover": 903774836.4
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
-    "dato": "2026-12-01",
-    "aksjeverdi": 20.72,
-    "mcap": 20202000000.0,
-    "turnover": 58694962.04
+    "ticker": "DNB",
+    "navn": "DNB Bank",
+    "dato": "2026-12-21",
+    "aksjeverdi": 312.6,
+    "mcap": 450351836486.0,
+    "turnover": 488560205.82
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-02",
-    "aksjeverdi": 20.9,
-    "mcap": 20377500000.0,
-    "turnover": 38512400.88
+    "aksjeverdi": 145.3,
+    "mcap": 35784288572.0,
+    "turnover": 78252586.2
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-03",
-    "aksjeverdi": 20.58,
-    "mcap": 20065500000.0,
-    "turnover": 44691488.82
+    "aksjeverdi": 144.8,
+    "mcap": 35661149244.0,
+    "turnover": 52215489.9
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-04",
-    "aksjeverdi": 20.5,
-    "mcap": 19987500000.0,
-    "turnover": 32903575.8
+    "aksjeverdi": 141.2,
+    "mcap": 34774546086.0,
+    "turnover": 58909848.2
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-07",
-    "aksjeverdi": 20.6,
-    "mcap": 20085000000.0,
-    "turnover": 28333437.94
+    "aksjeverdi": 143.0,
+    "mcap": 35217847665.0,
+    "turnover": 37217638.0
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-08",
-    "aksjeverdi": 20.64,
-    "mcap": 20124000000.0,
-    "turnover": 27243022.26
+    "aksjeverdi": 146.0,
+    "mcap": 35956683630.0,
+    "turnover": 62407783.4
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-09",
-    "aksjeverdi": 21.14,
-    "mcap": 20611500000.0,
-    "turnover": 52235782.42
+    "aksjeverdi": 147.0,
+    "mcap": 36202962285.0,
+    "turnover": 57478174.1
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-10",
-    "aksjeverdi": 20.96,
-    "mcap": 20436000000.0,
-    "turnover": 30105082.78
+    "aksjeverdi": 146.1,
+    "mcap": 35981311496.0,
+    "turnover": 49574581.8
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-11",
-    "aksjeverdi": 19.7,
-    "mcap": 19207500000.0,
-    "turnover": 68244538.97
+    "aksjeverdi": 140.6,
+    "mcap": 34626778893.0,
+    "turnover": 68030069.9
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-14",
-    "aksjeverdi": 20.16,
-    "mcap": 19656000000.0,
-    "turnover": 35143994.67
+    "aksjeverdi": 139.8,
+    "mcap": 34429755969.0,
+    "turnover": 46613317.1
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-15",
-    "aksjeverdi": 19.76,
-    "mcap": 19266000000.0,
-    "turnover": 37036317.74
+    "aksjeverdi": 138.4,
+    "mcap": 34084965852.0,
+    "turnover": 52813359.8
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-16",
-    "aksjeverdi": 19.73,
-    "mcap": 19236750000.0,
-    "turnover": 35605234.07
+    "aksjeverdi": 139.0,
+    "mcap": 34232733045.0,
+    "turnover": 47390545.2
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-17",
-    "aksjeverdi": 20.26,
-    "mcap": 19753500000.0,
-    "turnover": 32936735.33
+    "aksjeverdi": 141.0,
+    "mcap": 34725290355.0,
+    "turnover": 59577853.9
   },
   {
-    "ticker": "DNO",
-    "navn": "DNO",
+    "ticker": "DOFG",
+    "navn": "DOF Group",
     "dato": "2026-12-18",
-    "aksjeverdi": 20.6,
-    "mcap": 20085000000.0,
-    "turnover": 87975218.56
+    "aksjeverdi": 145.2,
+    "mcap": 35759660706.0,
+    "turnover": 143182889.0
   },
   {
-    "ticker": "ELK",
-    "navn": "Elkem",
-    "dato": "2026-12-01",
-    "aksjeverdi": 32.76,
-    "mcap": 12048129082.0,
-    "turnover": 37563435.38
+    "ticker": "DOFG",
+    "navn": "DOF Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 148.1,
+    "mcap": 36473868806.0,
+    "turnover": 74198181.3
   },
   {
     "ticker": "ELK",
@@ -1568,12 +1672,12 @@
     "turnover": 24382524.66
   },
   {
-    "ticker": "ENTRA",
-    "navn": "Entra",
-    "dato": "2026-12-01",
-    "aksjeverdi": 103.2,
-    "mcap": 18704731164.0,
-    "turnover": 14576477.6
+    "ticker": "ELK",
+    "navn": "Elkem",
+    "dato": "2026-12-21",
+    "aksjeverdi": 34.22,
+    "mcap": 12585072564.0,
+    "turnover": 14563710.72
   },
   {
     "ticker": "ENTRA",
@@ -1680,12 +1784,12 @@
     "turnover": 27481702.4
   },
   {
-    "ticker": "EQNR",
-    "navn": "Equinor",
-    "dato": "2026-12-01",
-    "aksjeverdi": 396.9,
-    "mcap": 948888293976.0,
-    "turnover": 1392225070.2
+    "ticker": "ENTRA",
+    "navn": "Entra",
+    "dato": "2026-12-21",
+    "aksjeverdi": 104.4,
+    "mcap": 18922228038.0,
+    "turnover": 9390125.0
   },
   {
     "ticker": "EQNR",
@@ -1792,12 +1896,12 @@
     "turnover": 2994776388.1
   },
   {
-    "ticker": "EQVA",
-    "navn": "Eqva",
-    "dato": "2026-12-01",
-    "aksjeverdi": 2.24,
-    "mcap": 199757900.0,
-    "turnover": 78467.07
+    "ticker": "EQNR",
+    "navn": "Equinor",
+    "dato": "2026-12-21",
+    "aksjeverdi": 381.2,
+    "mcap": 911353534048.0,
+    "turnover": 532507592.2
   },
   {
     "ticker": "EQVA",
@@ -1904,12 +2008,12 @@
     "turnover": 337119.825
   },
   {
-    "ticker": "GJF",
-    "navn": "Gjensidige Forsikring",
-    "dato": "2026-12-01",
-    "aksjeverdi": 286.2,
-    "mcap": 143100000000.0,
-    "turnover": 91262958.0
+    "ticker": "EQVA",
+    "navn": "Eqva",
+    "dato": "2026-12-21",
+    "aksjeverdi": 2.07,
+    "mcap": 184597702.0,
+    "turnover": 258420.23
   },
   {
     "ticker": "GJF",
@@ -2016,12 +2120,12 @@
     "turnover": 205443336.0
   },
   {
-    "ticker": "GSF",
-    "navn": "Grieg Seafood",
-    "dato": "2026-12-01",
-    "aksjeverdi": 21.14,
-    "mcap": 2368227843.0,
-    "turnover": 3505173.36
+    "ticker": "GJF",
+    "navn": "Gjensidige Forsikring",
+    "dato": "2026-12-21",
+    "aksjeverdi": 286.2,
+    "mcap": 143100000000.0,
+    "turnover": 66564819.8
   },
   {
     "ticker": "GSF",
@@ -2128,12 +2232,12 @@
     "turnover": 6118151.02
   },
   {
-    "ticker": "HAVI",
-    "navn": "Havila Shipping",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.71,
-    "mcap": 195369901.0,
-    "turnover": 2919408.33
+    "ticker": "GSF",
+    "navn": "Grieg Seafood",
+    "dato": "2026-12-21",
+    "aksjeverdi": 20.74,
+    "mcap": 2323417477.0,
+    "turnover": 5508159.48
   },
   {
     "ticker": "HAVI",
@@ -2240,12 +2344,12 @@
     "turnover": 73320.38
   },
   {
-    "ticker": "HPUR",
-    "navn": "Hexagon Purus",
-    "dato": "2026-12-01",
-    "aksjeverdi": 2.65,
-    "mcap": 113548819.0,
-    "turnover": 445301.02
+    "ticker": "HAVI",
+    "navn": "Havila Shipping",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.88,
+    "mcap": 242148610.0,
+    "turnover": 170648.71
   },
   {
     "ticker": "HPUR",
@@ -2352,12 +2456,124 @@
     "turnover": 141648.52
   },
   {
-    "ticker": "IOX",
-    "navn": "Interoil Exploration and Production",
-    "dato": "2026-12-01",
-    "aksjeverdi": 1.65,
-    "mcap": 33221806.0,
-    "turnover": 97387.45
+    "ticker": "HPUR",
+    "navn": "Hexagon Purus",
+    "dato": "2026-12-21",
+    "aksjeverdi": 2.13,
+    "mcap": 91267541.0,
+    "turnover": 21136.58
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-02",
+    "aksjeverdi": 23.2,
+    "mcap": 3127945638.0,
+    "turnover": 89692583.25
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-03",
+    "aksjeverdi": 22.75,
+    "mcap": 3067274278.0,
+    "turnover": 67177081.0
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-04",
+    "aksjeverdi": 21.65,
+    "mcap": 2918966511.0,
+    "turnover": 40820556.4
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-07",
+    "aksjeverdi": 21.95,
+    "mcap": 2959414084.0,
+    "turnover": 44450264.2
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-08",
+    "aksjeverdi": 23.75,
+    "mcap": 3202099521.0,
+    "turnover": 88822254.45
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-09",
+    "aksjeverdi": 23.7,
+    "mcap": 3195358259.0,
+    "turnover": 82427019.9
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-10",
+    "aksjeverdi": 24.45,
+    "mcap": 3296477191.0,
+    "turnover": 166143559.85
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-11",
+    "aksjeverdi": 23.5,
+    "mcap": 3168393210.0,
+    "turnover": 83157414.8
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-14",
+    "aksjeverdi": 23.2,
+    "mcap": 3127945638.0,
+    "turnover": 39221382.8
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-15",
+    "aksjeverdi": 25.65,
+    "mcap": 3458267483.0,
+    "turnover": 174306825.1
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-16",
+    "aksjeverdi": 27.7,
+    "mcap": 3734659231.0,
+    "turnover": 203531500.95
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-17",
+    "aksjeverdi": 29.3,
+    "mcap": 3950379620.0,
+    "turnover": 168984696.65
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-18",
+    "aksjeverdi": 27.95,
+    "mcap": 3768365542.0,
+    "turnover": 191707400.8
+  },
+  {
+    "ticker": "HUNT",
+    "navn": "Hunter Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 27.4,
+    "mcap": 3694211658.0,
+    "turnover": 110585964.7
   },
   {
     "ticker": "IOX",
@@ -2464,12 +2680,124 @@
     "turnover": 32676.83
   },
   {
-    "ticker": "KID",
-    "navn": "Kid",
-    "dato": "2026-12-01",
-    "aksjeverdi": 150.8,
-    "mcap": 6129290430.0,
-    "turnover": 11113926.4
+    "ticker": "IOX",
+    "navn": "Interoil Exploration and Production",
+    "dato": "2026-12-21",
+    "aksjeverdi": 1.385,
+    "mcap": 27886183.0,
+    "turnover": 352384.975
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-02",
+    "aksjeverdi": 111.6,
+    "mcap": 6641118580.0,
+    "turnover": 6452642.2
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-03",
+    "aksjeverdi": 112.6,
+    "mcap": 6700626811.0,
+    "turnover": 7678935.2
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-04",
+    "aksjeverdi": 113.4,
+    "mcap": 6748233395.0,
+    "turnover": 5733818.0
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-07",
+    "aksjeverdi": 113.2,
+    "mcap": 6736331749.0,
+    "turnover": 4503409.2
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-08",
+    "aksjeverdi": 113.8,
+    "mcap": 6772036688.0,
+    "turnover": 6440086.4
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-09",
+    "aksjeverdi": 114.4,
+    "mcap": 6807741626.0,
+    "turnover": 5263324.0
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-10",
+    "aksjeverdi": 112.6,
+    "mcap": 6700626811.0,
+    "turnover": 6682646.6
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-11",
+    "aksjeverdi": 109.4,
+    "mcap": 6510200471.0,
+    "turnover": 7759361.8
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-14",
+    "aksjeverdi": 109.8,
+    "mcap": 6534003764.0,
+    "turnover": 6749319.2
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-15",
+    "aksjeverdi": 108.0,
+    "mcap": 6426888948.0,
+    "turnover": 8784734.6
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-16",
+    "aksjeverdi": 102.2,
+    "mcap": 6081741208.0,
+    "turnover": 694773110.6
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-17",
+    "aksjeverdi": 103.2,
+    "mcap": 6141249439.0,
+    "turnover": 25026137.6
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-18",
+    "aksjeverdi": 105.6,
+    "mcap": 6284069194.0,
+    "turnover": 36448189.1
+  },
+  {
+    "ticker": "KCC",
+    "navn": "Klaveness Combination Carriers",
+    "dato": "2026-12-21",
+    "aksjeverdi": 108.6,
+    "mcap": 6462593887.0,
+    "turnover": 17061760.2
   },
   {
     "ticker": "KID",
@@ -2576,12 +2904,12 @@
     "turnover": 5344631.0
   },
   {
-    "ticker": "KOG",
-    "navn": "Kongsberg Gruppen",
-    "dato": "2026-12-01",
-    "aksjeverdi": 366.6,
-    "mcap": 322464749217.0,
-    "turnover": 305337820.69
+    "ticker": "KID",
+    "navn": "Kid",
+    "dato": "2026-12-21",
+    "aksjeverdi": 151.2,
+    "mcap": 6145548494.0,
+    "turnover": 4604446.8
   },
   {
     "ticker": "KOG",
@@ -2688,12 +3016,12 @@
     "turnover": 827137820.3
   },
   {
-    "ticker": "KOMPL",
-    "navn": "Komplett",
-    "dato": "2026-12-01",
-    "aksjeverdi": 6.84,
-    "mcap": 1199333541.0,
-    "turnover": 286880.58
+    "ticker": "KOG",
+    "navn": "Kongsberg Gruppen",
+    "dato": "2026-12-21",
+    "aksjeverdi": 395.3,
+    "mcap": 347709534548.0,
+    "turnover": 365765814.65
   },
   {
     "ticker": "KOMPL",
@@ -2800,12 +3128,12 @@
     "turnover": 343905.7
   },
   {
-    "ticker": "LOKO",
-    "navn": "Lokotech Group",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.48,
-    "mcap": 331613038.0,
-    "turnover": 2060806.292
+    "ticker": "KOMPL",
+    "navn": "Komplett",
+    "dato": "2026-12-21",
+    "aksjeverdi": 6.88,
+    "mcap": 1206347188.0,
+    "turnover": 152496.22
   },
   {
     "ticker": "LOKO",
@@ -2912,12 +3240,12 @@
     "turnover": 1468633.0095
   },
   {
-    "ticker": "LYTIX",
-    "navn": "Lytix Biopharma",
-    "dato": "2026-12-01",
-    "aksjeverdi": 7.9,
-    "mcap": 686510040.0,
-    "turnover": 757842.32
+    "ticker": "LOKO",
+    "navn": "Lokotech Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.363,
+    "mcap": 250782360.0,
+    "turnover": 1690749.745
   },
   {
     "ticker": "LYTIX",
@@ -3024,12 +3352,124 @@
     "turnover": 726934.12
   },
   {
-    "ticker": "MGN",
-    "navn": "Magnora",
-    "dato": "2026-12-01",
-    "aksjeverdi": 20.2,
-    "mcap": 1461672141.0,
-    "turnover": 13837584.41
+    "ticker": "LYTIX",
+    "navn": "Lytix Biopharma",
+    "dato": "2026-12-21",
+    "aksjeverdi": 9.0,
+    "mcap": 782100045.0,
+    "turnover": 581004.38
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-02",
+    "aksjeverdi": 351.0,
+    "mcap": 6436404936.0,
+    "turnover": 9724060.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-03",
+    "aksjeverdi": 354.0,
+    "mcap": 6491416944.0,
+    "turnover": 6922687.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-04",
+    "aksjeverdi": 355.0,
+    "mcap": 6509754280.0,
+    "turnover": 12426149.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-07",
+    "aksjeverdi": 361.0,
+    "mcap": 6619778296.0,
+    "turnover": 14380950.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-08",
+    "aksjeverdi": 356.0,
+    "mcap": 6528091616.0,
+    "turnover": 6095495.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-09",
+    "aksjeverdi": 356.0,
+    "mcap": 6528091616.0,
+    "turnover": 8402557.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-10",
+    "aksjeverdi": 348.0,
+    "mcap": 6381392928.0,
+    "turnover": 4182494.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-11",
+    "aksjeverdi": 340.0,
+    "mcap": 6234694240.0,
+    "turnover": 11363922.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-14",
+    "aksjeverdi": 347.0,
+    "mcap": 6363055592.0,
+    "turnover": 8061688.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-15",
+    "aksjeverdi": 344.0,
+    "mcap": 6308043584.0,
+    "turnover": 5237445.5
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-16",
+    "aksjeverdi": 342.0,
+    "mcap": 6271368912.0,
+    "turnover": 9513687.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-17",
+    "aksjeverdi": 341.0,
+    "mcap": 6253031576.0,
+    "turnover": 5969534.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-18",
+    "aksjeverdi": 341.0,
+    "mcap": 6253031576.0,
+    "turnover": 10728066.0
+  },
+  {
+    "ticker": "MEDI",
+    "navn": "Medistim",
+    "dato": "2026-12-21",
+    "aksjeverdi": 343.0,
+    "mcap": 6289706248.0,
+    "turnover": 5869865.0
   },
   {
     "ticker": "MGN",
@@ -3136,12 +3576,12 @@
     "turnover": 4976039.4
   },
   {
-    "ticker": "MORLD",
-    "navn": "Moreld",
-    "dato": "2026-12-01",
-    "aksjeverdi": 29.2,
-    "mcap": 5243009475.0,
-    "turnover": 13886178.5
+    "ticker": "MGN",
+    "navn": "Magnora",
+    "dato": "2026-12-21",
+    "aksjeverdi": 20.75,
+    "mcap": 1501470145.0,
+    "turnover": 3757462.0
   },
   {
     "ticker": "MORLD",
@@ -3248,12 +3688,12 @@
     "turnover": 12179009.9
   },
   {
-    "ticker": "MOWI",
-    "navn": "Mowi",
-    "dato": "2026-12-01",
-    "aksjeverdi": 223.8,
-    "mcap": 118007635385.0,
-    "turnover": 272036903.0
+    "ticker": "MORLD",
+    "navn": "Moreld",
+    "dato": "2026-12-21",
+    "aksjeverdi": 30.7,
+    "mcap": 5512342153.0,
+    "turnover": 9108909.65
   },
   {
     "ticker": "MOWI",
@@ -3360,12 +3800,12 @@
     "turnover": 333412852.8
   },
   {
-    "ticker": "MPCES",
-    "navn": "MPC Energy Solutions",
-    "dato": "2026-11-30",
-    "aksjeverdi": 1.53,
-    "mcap": 34234740.0,
-    "turnover": 110994.575
+    "ticker": "MOWI",
+    "navn": "Mowi",
+    "dato": "2026-12-21",
+    "aksjeverdi": 217.8,
+    "mcap": 114843891809.0,
+    "turnover": 248574125.0
   },
   {
     "ticker": "MPCES",
@@ -3472,12 +3912,12 @@
     "turnover": 2168146.715
   },
   {
-    "ticker": "MVW",
-    "navn": "M Vest Water",
-    "dato": "2026-12-01",
-    "aksjeverdi": 7.15,
-    "mcap": 252363990.0,
-    "turnover": 113804.6
+    "ticker": "MPCES",
+    "navn": "MPC Energy Solutions",
+    "dato": "2026-12-21",
+    "aksjeverdi": 1.5,
+    "mcap": 35711250.0,
+    "turnover": 607311.19
   },
   {
     "ticker": "MVW",
@@ -3584,12 +4024,12 @@
     "turnover": 10125.0
   },
   {
-    "ticker": "NAS",
-    "navn": "Norwegian Air Shuttle",
-    "dato": "2026-12-01",
-    "aksjeverdi": 13.09,
-    "mcap": 13813077450.0,
-    "turnover": 95931216.86
+    "ticker": "MVW",
+    "navn": "M Vest Water",
+    "dato": "2026-12-21",
+    "aksjeverdi": 6.8,
+    "mcap": 240010508.0,
+    "turnover": 27200.0
   },
   {
     "ticker": "NAS",
@@ -3696,12 +4136,12 @@
     "turnover": 48383788.24
   },
   {
-    "ticker": "NAVA",
-    "navn": "Navamedic",
-    "dato": "2026-12-01",
-    "aksjeverdi": 10.4,
-    "mcap": 249406331.0,
-    "turnover": 192396.35
+    "ticker": "NAS",
+    "navn": "Norwegian Air Shuttle",
+    "dato": "2026-12-21",
+    "aksjeverdi": 14.155,
+    "mcap": 14936906898.0,
+    "turnover": 29542311.695
   },
   {
     "ticker": "NAVA",
@@ -3808,12 +4248,12 @@
     "turnover": 29536.2
   },
   {
-    "ticker": "NHY",
-    "navn": "Norsk Hydro",
-    "dato": "2026-12-01",
-    "aksjeverdi": 66.98,
-    "mcap": 132519202329.0,
-    "turnover": 343654689.44
+    "ticker": "NAVA",
+    "navn": "Navamedic",
+    "dato": "2026-12-21",
+    "aksjeverdi": 10.6,
+    "mcap": 254202607.0,
+    "turnover": 290236.25
   },
   {
     "ticker": "NHY",
@@ -3920,12 +4360,12 @@
     "turnover": 784165044.12
   },
   {
-    "ticker": "NKR",
-    "navn": "Nekkar",
-    "dato": "2026-12-01",
-    "aksjeverdi": 21.7,
-    "mcap": 2331168330.0,
-    "turnover": 3346432.5
+    "ticker": "NHY",
+    "navn": "Norsk Hydro",
+    "dato": "2026-12-21",
+    "aksjeverdi": 66.2,
+    "mcap": 130975980803.0,
+    "turnover": 270480881.44
   },
   {
     "ticker": "NKR",
@@ -4032,12 +4472,12 @@
     "turnover": 4922656.0
   },
   {
-    "ticker": "NOD",
-    "navn": "Nordic Semiconductor",
-    "dato": "2026-12-01",
-    "aksjeverdi": 175.0,
-    "mcap": 34961780000.0,
-    "turnover": 177132399.0
+    "ticker": "NKR",
+    "navn": "Nekkar",
+    "dato": "2026-12-21",
+    "aksjeverdi": 22.6,
+    "mcap": 2427852731.0,
+    "turnover": 3532945.9
   },
   {
     "ticker": "NOD",
@@ -4144,12 +4584,12 @@
     "turnover": 249928104.6
   },
   {
-    "ticker": "NOM",
-    "navn": "Nordic Mining",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.303,
-    "mcap": 37898694.0,
-    "turnover": 491727.4365
+    "ticker": "NOD",
+    "navn": "Nordic Semiconductor",
+    "dato": "2026-12-21",
+    "aksjeverdi": 192.9,
+    "mcap": 38537870640.0,
+    "turnover": 120133477.3
   },
   {
     "ticker": "NOM",
@@ -4256,12 +4696,12 @@
     "turnover": 369799.2085
   },
   {
-    "ticker": "NORBT",
-    "navn": "NORBIT",
-    "dato": "2026-12-01",
-    "aksjeverdi": 170.7,
-    "mcap": 10941470903.0,
-    "turnover": 45149901.6
+    "ticker": "NOM",
+    "navn": "Nordic Mining",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.24,
+    "mcap": 30018768.0,
+    "turnover": 201904.1905
   },
   {
     "ticker": "NORBT",
@@ -4368,12 +4808,12 @@
     "turnover": 16549030.5
   },
   {
-    "ticker": "NORDH",
-    "navn": "Nordhealth A",
-    "dato": "2026-11-30",
-    "aksjeverdi": 24.8,
-    "mcap": 1988755301.0,
-    "turnover": 37299.6
+    "ticker": "NORBT",
+    "navn": "NORBIT",
+    "dato": "2026-12-21",
+    "aksjeverdi": 186.9,
+    "mcap": 11979853028.0,
+    "turnover": 13069174.1
   },
   {
     "ticker": "NORDH",
@@ -4480,12 +4920,12 @@
     "turnover": 95670.4
   },
   {
-    "ticker": "NRC",
-    "navn": "NRC Group",
-    "dato": "2026-12-01",
-    "aksjeverdi": 8.82,
-    "mcap": 1525459122.0,
-    "turnover": 1140822.61
+    "ticker": "NORDH",
+    "navn": "Nordhealth A",
+    "dato": "2026-12-21",
+    "aksjeverdi": 24.8,
+    "mcap": 1988755301.0,
+    "turnover": 2535.6
   },
   {
     "ticker": "NRC",
@@ -4592,12 +5032,12 @@
     "turnover": 790775.67
   },
   {
-    "ticker": "NSKOG",
-    "navn": "Norske Skog",
-    "dato": "2026-12-01",
-    "aksjeverdi": 37.75,
-    "mcap": 3202643371.0,
-    "turnover": 3371623.4
+    "ticker": "NRC",
+    "navn": "NRC Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 9.82,
+    "mcap": 1698413671.0,
+    "turnover": 2207844.25
   },
   {
     "ticker": "NSKOG",
@@ -4704,12 +5144,12 @@
     "turnover": 11555590.6
   },
   {
-    "ticker": "OBSRV",
-    "navn": "Observe Medical",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.82,
-    "mcap": 111641698.0,
-    "turnover": 89516.81
+    "ticker": "NSKOG",
+    "navn": "Norske Skog",
+    "dato": "2026-12-21",
+    "aksjeverdi": 41.9,
+    "mcap": 3554722046.0,
+    "turnover": 4078152.5
   },
   {
     "ticker": "OBSRV",
@@ -4816,12 +5256,124 @@
     "turnover": 9323.766
   },
   {
-    "ticker": "ORK",
-    "navn": "Orkla",
-    "dato": "2026-12-01",
-    "aksjeverdi": 105.0,
-    "mcap": 103470144120.0,
-    "turnover": 224546904.15
+    "ticker": "OBSRV",
+    "navn": "Observe Medical",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.864,
+    "mcap": 117632228.0,
+    "turnover": 128042.36
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-02",
+    "aksjeverdi": 815.0,
+    "mcap": 32388545805.0,
+    "turnover": 64984492.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-03",
+    "aksjeverdi": 803.0,
+    "mcap": 31911659241.0,
+    "turnover": 59999793.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-04",
+    "aksjeverdi": 785.0,
+    "mcap": 31196329395.0,
+    "turnover": 88283905.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-07",
+    "aksjeverdi": 809.0,
+    "mcap": 32150102523.0,
+    "turnover": 64706725.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-08",
+    "aksjeverdi": 834.0,
+    "mcap": 33143616198.0,
+    "turnover": 66532214.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-09",
+    "aksjeverdi": 861.0,
+    "mcap": 34216610967.0,
+    "turnover": 71346643.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-10",
+    "aksjeverdi": 849.0,
+    "mcap": 33739724403.0,
+    "turnover": 69256981.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-11",
+    "aksjeverdi": 804.0,
+    "mcap": 31951399788.0,
+    "turnover": 79687930.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-14",
+    "aksjeverdi": 774.0,
+    "mcap": 30759183378.0,
+    "turnover": 61099347.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-15",
+    "aksjeverdi": 758.0,
+    "mcap": 30123334626.0,
+    "turnover": 62947142.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-16",
+    "aksjeverdi": 757.0,
+    "mcap": 30083594079.0,
+    "turnover": 115943701.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-17",
+    "aksjeverdi": 797.0,
+    "mcap": 31673215959.0,
+    "turnover": 76733630.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-18",
+    "aksjeverdi": 797.0,
+    "mcap": 31673215959.0,
+    "turnover": 106304548.0
+  },
+  {
+    "ticker": "OET",
+    "navn": "Okeanis Eco Tankers",
+    "dato": "2026-12-21",
+    "aksjeverdi": 836.0,
+    "mcap": 33223097292.0,
+    "turnover": 70607239.0
   },
   {
     "ticker": "ORK",
@@ -4928,12 +5480,12 @@
     "turnover": 326162948.2
   },
   {
-    "ticker": "OSUN",
-    "navn": "Ocean Sun",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.53,
-    "mcap": 47665455.0,
-    "turnover": 3428.636
+    "ticker": "ORK",
+    "navn": "Orkla",
+    "dato": "2026-12-21",
+    "aksjeverdi": 108.9,
+    "mcap": 107313320902.0,
+    "turnover": 211708349.6
   },
   {
     "ticker": "OSUN",
@@ -5040,12 +5592,12 @@
     "turnover": 76475.066
   },
   {
-    "ticker": "PEXIP",
-    "navn": "Pexip Holding",
-    "dato": "2026-12-01",
-    "aksjeverdi": 75.0,
-    "mcap": 7844111475.0,
-    "turnover": 14668921.8
+    "ticker": "OSUN",
+    "navn": "Ocean Sun",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.568,
+    "mcap": 51082978.0,
+    "turnover": 70597.562
   },
   {
     "ticker": "PEXIP",
@@ -5152,12 +5704,12 @@
     "turnover": 11911263.0
   },
   {
-    "ticker": "PLT",
-    "navn": "poLight",
-    "dato": "2026-12-01",
-    "aksjeverdi": 14.14,
-    "mcap": 3052743889.0,
-    "turnover": 9969769.96
+    "ticker": "PEXIP",
+    "navn": "Pexip Holding",
+    "dato": "2026-12-21",
+    "aksjeverdi": 81.3,
+    "mcap": 8503016839.0,
+    "turnover": 7936706.3
   },
   {
     "ticker": "PLT",
@@ -5264,12 +5816,12 @@
     "turnover": 4003438.68
   },
   {
-    "ticker": "PNOR",
-    "navn": "PetroNor E&P",
-    "dato": "2026-12-01",
-    "aksjeverdi": 11.86,
-    "mcap": 1688352300.0,
-    "turnover": 3306295.3
+    "ticker": "PLT",
+    "navn": "poLight",
+    "dato": "2026-12-21",
+    "aksjeverdi": 14.28,
+    "mcap": 3082969076.0,
+    "turnover": 3234191.58
   },
   {
     "ticker": "PNOR",
@@ -5376,12 +5928,12 @@
     "turnover": 1274734.62
   },
   {
-    "ticker": "PPG",
-    "navn": "Pioneer Property Group Pref",
-    "dato": "2026-12-01",
-    "aksjeverdi": 106.5,
-    "mcap": 465250894.0,
-    "turnover": 317075.0
+    "ticker": "PNOR",
+    "navn": "PetroNor E&P",
+    "dato": "2026-12-21",
+    "aksjeverdi": 11.28,
+    "mcap": 1605785324.0,
+    "turnover": 832566.76
   },
   {
     "ticker": "PPG",
@@ -5488,12 +6040,124 @@
     "turnover": 654658.5
   },
   {
-    "ticker": "PROXI",
-    "navn": "Proximar Seafood",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.0402,
-    "mcap": 21039565.0,
-    "turnover": 832952.0692
+    "ticker": "PPG",
+    "navn": "Pioneer Property Group Pref",
+    "dato": "2026-12-21",
+    "aksjeverdi": 106.5,
+    "mcap": 465250894.0,
+    "turnover": 883780.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-02",
+    "aksjeverdi": 503.0,
+    "mcap": 41497500000.0,
+    "turnover": 40585848.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-03",
+    "aksjeverdi": 501.5,
+    "mcap": 41373750000.0,
+    "turnover": 24658001.4
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-04",
+    "aksjeverdi": 514.5,
+    "mcap": 42446250000.0,
+    "turnover": 55669939.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-07",
+    "aksjeverdi": 526.5,
+    "mcap": 43436250000.0,
+    "turnover": 50137108.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-08",
+    "aksjeverdi": 528.0,
+    "mcap": 43560000000.0,
+    "turnover": 97076284.5
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-09",
+    "aksjeverdi": 533.0,
+    "mcap": 43972500000.0,
+    "turnover": 77871500.5
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-10",
+    "aksjeverdi": 527.5,
+    "mcap": 43518750000.0,
+    "turnover": 32795737.5
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-11",
+    "aksjeverdi": 522.5,
+    "mcap": 43106250000.0,
+    "turnover": 72531042.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-14",
+    "aksjeverdi": 527.0,
+    "mcap": 43477500000.0,
+    "turnover": 62081313.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-15",
+    "aksjeverdi": 523.0,
+    "mcap": 43147500000.0,
+    "turnover": 30478345.5
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-16",
+    "aksjeverdi": 515.5,
+    "mcap": 42528750000.0,
+    "turnover": 56770696.0
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-17",
+    "aksjeverdi": 503.0,
+    "mcap": 41497500000.0,
+    "turnover": 76480030.4
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-18",
+    "aksjeverdi": 514.5,
+    "mcap": 42446250000.0,
+    "turnover": 154066615.8
+  },
+  {
+    "ticker": "PROT",
+    "navn": "Protector Forsikring",
+    "dato": "2026-12-21",
+    "aksjeverdi": 515.0,
+    "mcap": 42487500000.0,
+    "turnover": 21366486.5
   },
   {
     "ticker": "PROXI",
@@ -5600,12 +6264,12 @@
     "turnover": 418556.2262
   },
   {
-    "ticker": "PUBLI",
-    "navn": "Public Property Invest",
-    "dato": "2026-12-01",
-    "aksjeverdi": 18.75,
-    "mcap": 18473435016.0,
-    "turnover": 5691455.25
+    "ticker": "PROXI",
+    "navn": "Proximar Seafood",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.0206,
+    "mcap": 98934716.0,
+    "turnover": 476866.7386
   },
   {
     "ticker": "PUBLI",
@@ -5712,12 +6376,12 @@
     "turnover": 41761913.4
   },
   {
-    "ticker": "SCATC",
-    "navn": "Scatec",
-    "dato": "2026-12-01",
-    "aksjeverdi": 85.2,
-    "mcap": 13624951830.0,
-    "turnover": 34991772.65
+    "ticker": "PUBLI",
+    "navn": "Public Property Invest",
+    "dato": "2026-12-21",
+    "aksjeverdi": 18.31,
+    "mcap": 18161232349.0,
+    "turnover": 4276121.63
   },
   {
     "ticker": "SCATC",
@@ -5824,12 +6488,12 @@
     "turnover": 45795427.65
   },
   {
-    "ticker": "SMOP",
-    "navn": "Smartoptics Group",
-    "dato": "2026-12-01",
-    "aksjeverdi": 57.2,
-    "mcap": 5608203630.0,
-    "turnover": 14107538.4
+    "ticker": "SCATC",
+    "navn": "Scatec",
+    "dato": "2026-12-21",
+    "aksjeverdi": 91.5,
+    "mcap": 14632430662.0,
+    "turnover": 33588905.8
   },
   {
     "ticker": "SMOP",
@@ -5936,12 +6600,12 @@
     "turnover": 13311284.2
   },
   {
-    "ticker": "SOFTX",
-    "navn": "SoftOx Solutions",
-    "dato": "2026-12-01",
-    "aksjeverdi": 0.0953,
-    "mcap": 258215469.0,
-    "turnover": 1019108.8032
+    "ticker": "SMOP",
+    "navn": "Smartoptics Group",
+    "dato": "2026-12-21",
+    "aksjeverdi": 67.2,
+    "mcap": 6588658810.0,
+    "turnover": 20273005.6
   },
   {
     "ticker": "SOFTX",
@@ -6048,12 +6712,12 @@
     "turnover": 1524857.2312
   },
   {
-    "ticker": "STB",
-    "navn": "Storebrand",
-    "dato": "2026-12-01",
-    "aksjeverdi": 202.6,
-    "mcap": 86613570167.0,
-    "turnover": 69219190.2
+    "ticker": "SOFTX",
+    "navn": "SoftOx Solutions",
+    "dato": "2026-12-21",
+    "aksjeverdi": 0.096,
+    "mcap": 260112120.0,
+    "turnover": 566532.4428
   },
   {
     "ticker": "STB",
@@ -6160,12 +6824,12 @@
     "turnover": 172272083.5
   },
   {
-    "ticker": "SUBC",
-    "navn": "Subsea 7",
-    "dato": "2026-12-01",
-    "aksjeverdi": 378.0,
-    "mcap": 113248800000.0,
-    "turnover": 275939699.4
+    "ticker": "STB",
+    "navn": "Storebrand",
+    "dato": "2026-12-21",
+    "aksjeverdi": 203.0,
+    "mcap": 86784574254.0,
+    "turnover": 77577951.6
   },
   {
     "ticker": "SUBC",
@@ -6272,12 +6936,12 @@
     "turnover": 346386594.2
   },
   {
-    "ticker": "TECH",
-    "navn": "Techstep",
-    "dato": "2026-12-01",
-    "aksjeverdi": 1.375,
-    "mcap": 196890008.0,
-    "turnover": 278645.27
+    "ticker": "SUBC",
+    "navn": "Subsea 7",
+    "dato": "2026-12-21",
+    "aksjeverdi": 392.2,
+    "mcap": 117503120000.0,
+    "turnover": 82264031.8
   },
   {
     "ticker": "TECH",
@@ -6384,12 +7048,12 @@
     "turnover": 7399511.645
   },
   {
-    "ticker": "TEL",
-    "navn": "Telenor",
-    "dato": "2026-12-01",
-    "aksjeverdi": 132.1,
-    "mcap": 180759033547.0,
-    "turnover": 223796104.0
+    "ticker": "TECH",
+    "navn": "Techstep",
+    "dato": "2026-12-21",
+    "aksjeverdi": 1.875,
+    "mcap": 268486374.0,
+    "turnover": 2774093.905
   },
   {
     "ticker": "TEL",
@@ -6496,12 +7160,12 @@
     "turnover": 522397139.7
   },
   {
-    "ticker": "VAR",
-    "navn": "Vår Energi",
-    "dato": "2026-12-01",
-    "aksjeverdi": 44.89,
-    "mcap": 123241286562.0,
-    "turnover": 452662587.55
+    "ticker": "TEL",
+    "navn": "Telenor",
+    "dato": "2026-12-21",
+    "aksjeverdi": 136.7,
+    "mcap": 187053443496.0,
+    "turnover": 117447421.6
   },
   {
     "ticker": "VAR",
@@ -6608,12 +7272,12 @@
     "turnover": 545240090.37
   },
   {
-    "ticker": "WEST",
-    "navn": "Western Bulk Chartering",
-    "dato": "2026-12-01",
-    "aksjeverdi": 24.5,
-    "mcap": 823683018.0,
-    "turnover": 209209.0
+    "ticker": "VAR",
+    "navn": "Vår Energi",
+    "dato": "2026-12-21",
+    "aksjeverdi": 44.05,
+    "mcap": 120935145312.0,
+    "turnover": 186370524.93
   },
   {
     "ticker": "WEST",
@@ -6720,12 +7384,12 @@
     "turnover": 242429.3
   },
   {
-    "ticker": "WSTEP",
-    "navn": "Webstep",
-    "dato": "2026-12-01",
-    "aksjeverdi": 11.5,
-    "mcap": 324158182.0,
-    "turnover": 105883.65
+    "ticker": "WEST",
+    "navn": "Western Bulk Chartering",
+    "dato": "2026-12-21",
+    "aksjeverdi": 24.8,
+    "mcap": 833768932.0,
+    "turnover": 162780.1
   },
   {
     "ticker": "WSTEP",
@@ -6832,12 +7496,12 @@
     "turnover": 99368.4
   },
   {
-    "ticker": "WWIB",
-    "navn": "Wilh. Wilhelmsen Holding ser. B",
-    "dato": "2026-12-01",
-    "aksjeverdi": 873.0,
-    "mcap": 38376633781.0,
-    "turnover": 5326993.0
+    "ticker": "WSTEP",
+    "navn": "Webstep",
+    "dato": "2026-12-21",
+    "aksjeverdi": 11.75,
+    "mcap": 331205099.0,
+    "turnover": 845542.6
   },
   {
     "ticker": "WWIB",
@@ -6944,12 +7608,12 @@
     "turnover": 22498344.0
   },
   {
-    "ticker": "ZAP",
-    "navn": "Zaptec",
-    "dato": "2026-12-01",
-    "aksjeverdi": 60.1,
-    "mcap": 5259999479.0,
-    "turnover": 32796913.5
+    "ticker": "WWIB",
+    "navn": "Wilh. Wilhelmsen Holding ser. B",
+    "dato": "2026-12-21",
+    "aksjeverdi": 940.0,
+    "mcap": 40625909175.0,
+    "turnover": 5102785.0
   },
   {
     "ticker": "ZAP",
@@ -7056,12 +7720,12 @@
     "turnover": 67862390.2
   },
   {
-    "ticker": "ZLNA",
-    "navn": "Zelluna",
-    "dato": "2026-12-01",
-    "aksjeverdi": 16.1,
-    "mcap": 480754227.0,
-    "turnover": 597242.4
+    "ticker": "ZAP",
+    "navn": "Zaptec",
+    "dato": "2026-12-21",
+    "aksjeverdi": 74.7,
+    "mcap": 6537803013.0,
+    "turnover": 35186636.8
   },
   {
     "ticker": "ZLNA",
@@ -7166,5 +7830,13 @@
     "aksjeverdi": 15.4,
     "mcap": 459851869.0,
     "turnover": 197400.65
+  },
+  {
+    "ticker": "ZLNA",
+    "navn": "Zelluna",
+    "dato": "2026-12-21",
+    "aksjeverdi": 16.0,
+    "mcap": 477768176.0,
+    "turnover": 1076343.5
   }
 ]
