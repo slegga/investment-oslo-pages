@@ -1,6 +1,6 @@
 {
   "fra_dato": "2026-05-11",
-  "til_dato": "2026-12-23",
+  "til_dato": "2026-12-24",
   "startkapital": 100000.0,
   "datoer": [
     "2026-05-11",
@@ -158,7 +158,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "strategier": [
     {
@@ -169,15 +170,15 @@
       "slutt_verdi": 144915.66,
       "resultat": 44915.66,
       "avkastning_pct": 44.92,
-      "avkastning_aar_pct": 82.06,
+      "avkastning_aar_pct": 81.58,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 21.35,
       "daarligste_halvperiode_pct": 19.42,
       "beta": 0.7217,
-      "volatilitet": 0.01232,
+      "volatilitet": 0.012282,
       "maks_drawdown": 0.093252,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -335,6 +336,7 @@
         138484.27,
         140446.02,
         143592.12,
+        144915.66,
         144915.66
       ]
     },
@@ -346,15 +348,15 @@
       "slutt_verdi": 127699.28,
       "resultat": 27699.28,
       "avkastning_pct": 27.7,
-      "avkastning_aar_pct": 48.42,
+      "avkastning_aar_pct": 48.16,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 18.89,
       "daarligste_halvperiode_pct": 7.41,
       "beta": 0.3267,
-      "volatilitet": 0.008957,
+      "volatilitet": 0.008929,
       "maks_drawdown": 0.054626,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -512,6 +514,7 @@
         124917.46,
         125417.97,
         126209.47,
+        127699.28,
         127699.28
       ]
     },
@@ -523,15 +526,15 @@
       "slutt_verdi": 122543.6,
       "resultat": 22543.6,
       "avkastning_pct": 22.54,
-      "avkastning_aar_pct": 38.87,
+      "avkastning_aar_pct": 38.66,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 14.04,
       "daarligste_halvperiode_pct": 7.46,
       "beta": 0.1926,
-      "volatilitet": 0.008291,
+      "volatilitet": 0.008265,
       "maks_drawdown": 0.054155,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -689,6 +692,7 @@
         119898.96,
         121362.05,
         121919.7,
+        122543.6,
         122543.6
       ]
     },
@@ -700,15 +704,15 @@
       "slutt_verdi": 118602.45,
       "resultat": 18602.45,
       "avkastning_pct": 18.6,
-      "avkastning_aar_pct": 31.72,
+      "avkastning_aar_pct": 31.56,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 14.61,
       "daarligste_halvperiode_pct": 3.49,
       "beta": 0.3167,
-      "volatilitet": 0.009892,
+      "volatilitet": 0.009861,
       "maks_drawdown": 0.099911,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -866,6 +870,7 @@
         110832.46,
         111626.25,
         117860.43,
+        118602.45,
         118602.45
       ]
     },
@@ -877,15 +882,15 @@
       "slutt_verdi": 117060.49,
       "resultat": 17060.49,
       "avkastning_pct": 17.06,
-      "avkastning_aar_pct": 28.97,
+      "avkastning_aar_pct": 28.82,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 8.48,
       "daarligste_halvperiode_pct": 7.91,
       "beta": 0.3999,
-      "volatilitet": 0.014745,
+      "volatilitet": 0.014698,
       "maks_drawdown": 0.158007,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -1043,6 +1048,7 @@
         110704.29,
         111047.27,
         116655.75,
+        117060.49,
         117060.49
       ]
     },
@@ -1054,15 +1060,15 @@
       "slutt_verdi": 115851.76,
       "resultat": 15851.76,
       "avkastning_pct": 15.85,
-      "avkastning_aar_pct": 26.83,
+      "avkastning_aar_pct": 26.69,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 8.73,
       "daarligste_halvperiode_pct": 6.55,
       "beta": 0.3805,
-      "volatilitet": 0.014676,
+      "volatilitet": 0.014629,
       "maks_drawdown": 0.154882,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -1220,6 +1226,7 @@
         109389.79,
         109757.41,
         115300.09,
+        115851.76,
         115851.76
       ]
     },
@@ -1231,15 +1238,15 @@
       "slutt_verdi": 112459.67,
       "resultat": 12459.67,
       "avkastning_pct": 12.46,
-      "avkastning_aar_pct": 20.88,
+      "avkastning_aar_pct": 20.78,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 7.52,
       "daarligste_halvperiode_pct": 4.59,
       "beta": 0.5784,
-      "volatilitet": 0.014235,
+      "volatilitet": 0.014189,
       "maks_drawdown": 0.154482,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -1397,6 +1404,7 @@
         110154.44,
         110880.21,
         111856.61,
+        112459.67,
         112459.67
       ]
     },
@@ -1408,15 +1416,15 @@
       "slutt_verdi": 111845.6,
       "resultat": 11845.6,
       "avkastning_pct": 11.85,
-      "avkastning_aar_pct": 19.82,
+      "avkastning_aar_pct": 19.72,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 6.96,
       "daarligste_halvperiode_pct": 4.57,
       "beta": 0.6156,
-      "volatilitet": 0.014049,
+      "volatilitet": 0.014004,
       "maks_drawdown": 0.144783,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -1574,6 +1582,7 @@
         104659.42,
         105603.69,
         111549.58,
+        111845.6,
         111845.6
       ]
     },
@@ -1585,15 +1594,15 @@
       "slutt_verdi": 110567.09,
       "resultat": 10567.09,
       "avkastning_pct": 10.57,
-      "avkastning_aar_pct": 17.61,
+      "avkastning_aar_pct": 17.53,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 6.02,
       "daarligste_halvperiode_pct": 4.28,
       "beta": 0.6084,
-      "volatilitet": 0.015125,
+      "volatilitet": 0.015076,
       "maks_drawdown": 0.169962,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -1751,6 +1760,7 @@
         108336.09,
         109012.99,
         109973.31,
+        110567.09,
         110567.09
       ]
     },
@@ -1762,15 +1772,15 @@
       "slutt_verdi": 109578.22,
       "resultat": 9578.22,
       "avkastning_pct": 9.58,
-      "avkastning_aar_pct": 15.92,
+      "avkastning_aar_pct": 15.84,
       "antall_positive_halvperioder": 2,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 6.12,
       "daarligste_halvperiode_pct": 3.26,
       "beta": 0.3163,
-      "volatilitet": 0.013926,
+      "volatilitet": 0.013881,
       "maks_drawdown": 0.136953,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -1928,6 +1938,7 @@
         107476.43,
         108505.43,
         108002.72,
+        109578.22,
         109578.22
       ]
     },
@@ -1939,15 +1950,15 @@
       "slutt_verdi": 105279.99,
       "resultat": 5279.99,
       "avkastning_pct": 5.28,
-      "avkastning_aar_pct": 8.66,
+      "avkastning_aar_pct": 8.63,
       "antall_positive_halvperioder": 1,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 10.05,
       "daarligste_halvperiode_pct": -4.33,
       "beta": 0.0691,
-      "volatilitet": 0.011046,
+      "volatilitet": 0.011011,
       "maks_drawdown": 0.094337,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -2105,6 +2116,7 @@
         101905.68,
         104160.48,
         104008.75,
+        105279.99,
         105279.99
       ]
     },
@@ -2116,15 +2128,15 @@
       "slutt_verdi": 105255.81,
       "resultat": 5255.81,
       "avkastning_pct": 5.26,
-      "avkastning_aar_pct": 8.62,
+      "avkastning_aar_pct": 8.59,
       "antall_positive_halvperioder": 1,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 9.87,
       "daarligste_halvperiode_pct": -4.2,
       "beta": 0.065,
-      "volatilitet": 0.01091,
+      "volatilitet": 0.010875,
       "maks_drawdown": 0.090504,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -2282,6 +2294,7 @@
         101861.25,
         104136.51,
         103984.69,
+        105255.81,
         105255.81
       ]
     },
@@ -2293,15 +2306,15 @@
       "slutt_verdi": 102833.94,
       "resultat": 2833.94,
       "avkastning_pct": 2.83,
-      "avkastning_aar_pct": 4.62,
+      "avkastning_aar_pct": 4.6,
       "antall_positive_halvperioder": 1,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 5.82,
       "daarligste_halvperiode_pct": -2.82,
       "beta": 0.3817,
-      "volatilitet": 0.016635,
+      "volatilitet": 0.016582,
       "maks_drawdown": 0.17407,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -2459,6 +2472,7 @@
         100916.42,
         101839.63,
         101368.84,
+        102833.94,
         102833.94
       ]
     },
@@ -2470,15 +2484,15 @@
       "slutt_verdi": 101682.37,
       "resultat": 1682.37,
       "avkastning_pct": 1.68,
-      "avkastning_aar_pct": 2.73,
+      "avkastning_aar_pct": 2.72,
       "antall_positive_halvperioder": 1,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 2.78,
       "daarligste_halvperiode_pct": -1.07,
       "beta": 1.0063,
-      "volatilitet": 0.009093,
+      "volatilitet": 0.009063,
       "maks_drawdown": 0.114832,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -2636,6 +2650,7 @@
         99179.97,
         99963.31,
         101327.97,
+        101682.37,
         101682.37
       ]
     },
@@ -2653,9 +2668,9 @@
       "beste_halvperiode_pct": 4.72,
       "daarligste_halvperiode_pct": -4.43,
       "beta": 0.2871,
-      "volatilitet": 0.012633,
+      "volatilitet": 0.012593,
       "maks_drawdown": 0.159729,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -2813,6 +2828,7 @@
         96737.48,
         97590.13,
         99718.82,
+        100082.31,
         100082.31
       ]
     },
@@ -2824,15 +2840,15 @@
       "slutt_verdi": 99810.62,
       "resultat": -189.38,
       "avkastning_pct": -0.19,
-      "avkastning_aar_pct": -0.31,
+      "avkastning_aar_pct": -0.3,
       "antall_positive_halvperioder": 1,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": 4.75,
       "daarligste_halvperiode_pct": -4.72,
       "beta": 0.2873,
-      "volatilitet": 0.012625,
+      "volatilitet": 0.012585,
       "maks_drawdown": 0.160914,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -2990,6 +3006,7 @@
         96478.5,
         97326.01,
         99448.31,
+        99810.62,
         99810.62
       ]
     },
@@ -3001,15 +3018,15 @@
       "slutt_verdi": 85973.39,
       "resultat": -14026.61,
       "avkastning_pct": -14.03,
-      "avkastning_aar_pct": -21.66,
+      "avkastning_aar_pct": -21.57,
       "antall_positive_halvperioder": 0,
       "antall_halvperioder": 2,
       "beste_halvperiode_pct": -6.33,
       "daarligste_halvperiode_pct": -8.21,
-      "beta": 0.1695,
-      "volatilitet": 0.014281,
+      "beta": 0.1694,
+      "volatilitet": 0.014235,
       "maks_drawdown": 0.229462,
-      "antall_handelsdager": 156,
+      "antall_handelsdager": 157,
       "lookahead": false,
       "verdier": [
         100000.0,
@@ -3167,6 +3184,7 @@
         85564.19,
         85120.53,
         86609.78,
+        85973.39,
         85973.39
       ]
     }
