@@ -1,993 +1,993 @@
 [
   {
-    "id": 14226,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14356,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Gjensidige Forsikring",
     "ticker": "GJF",
     "kurs": 294.8,
     "antall": 32,
     "investert": 9434.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14228,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14358,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Vår Energi",
     "ticker": "VAR",
     "kurs": 44.07,
     "antall": 214,
     "investert": 9431.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14230,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14360,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Mowi",
     "ticker": "MOWI",
     "kurs": 224.2,
     "antall": 42,
     "investert": 9416.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14227,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14357,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Norsk Hydro",
     "ticker": "NHY",
     "kurs": 66.7,
     "antall": 141,
     "investert": 9405.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14225,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14355,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Telenor",
     "ticker": "TEL",
     "kurs": 139.5,
     "antall": 67,
     "investert": 9346.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14224,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14354,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Aker BP",
     "ticker": "AKRBP",
     "kurs": 311.1,
     "antall": 30,
     "investert": 9333.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14223,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14353,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Kongsberg Gruppen",
     "ticker": "KOG",
     "kurs": 405.0,
     "antall": 23,
     "investert": 9315.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14222,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14352,
+    "portefolje_rebalansering_id": 1436,
     "navn": "DNB Bank",
     "ticker": "DNB",
     "kurs": 319.4,
     "antall": 29,
     "investert": 9263.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14229,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14359,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Subsea 7",
     "ticker": "SUBC",
     "kurs": 402.4,
     "antall": 23,
     "investert": 9255.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14221,
-    "portefolje_rebalansering_id": 1423,
+    "id": 14351,
+    "portefolje_rebalansering_id": 1436,
     "navn": "Equinor",
     "ticker": "EQNR",
     "kurs": 384.1,
     "antall": 24,
     "investert": 9218.0,
     "porteføljenavn": "Størst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14232,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14362,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Ace Digital",
     "ticker": "ACED",
     "kurs": 0.36,
     "antall": 25807,
     "investert": 9291.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14233,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14363,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Huddlestock Fintech",
     "ticker": "HUDL",
     "kurs": 0.62,
     "antall": 14984,
     "investert": 9290.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14235,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14365,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Scana",
     "ticker": "SCANA",
     "kurs": 1.425,
     "antall": 6519,
     "investert": 9290.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14231,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14361,
+    "portefolje_rebalansering_id": 1437,
     "navn": "ArcticZymes Technologies",
     "ticker": "AZT",
     "kurs": 24.9,
     "antall": 373,
     "investert": 9288.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14236,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14366,
+    "portefolje_rebalansering_id": 1437,
     "navn": "General Oceans",
     "ticker": "GENO",
     "kurs": 14.72,
     "antall": 631,
     "investert": 9288.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14237,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14367,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Dellia Group",
     "ticker": "DELIA",
     "kurs": 14.54,
     "antall": 638,
     "investert": 9277.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14234,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14364,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Selvaag Bolig",
     "ticker": "SBO",
     "kurs": 30.5,
     "antall": 304,
     "investert": 9272.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14238,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14368,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Pexip Holding",
     "ticker": "PEXIP",
     "kurs": 82.6,
     "antall": 112,
     "investert": 9251.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14240,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14370,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Bouvet",
     "ticker": "BOUV",
     "kurs": 56.0,
     "antall": 165,
     "investert": 9240.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14239,
-    "portefolje_rebalansering_id": 1424,
+    "id": 14369,
+    "portefolje_rebalansering_id": 1437,
     "navn": "Zaptec",
     "ticker": "ZAP",
     "kurs": 76.9,
     "antall": 120,
     "investert": 9228.0,
     "porteføljenavn": "overvurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14241,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14371,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Interoil Exploration and Production",
     "ticker": "IOX",
     "kurs": 1.32,
     "antall": 6093,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14243,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14373,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Ocean GeoLoop",
     "ticker": "OCEAN",
     "kurs": 0.386,
     "antall": 20838,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14244,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14374,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Golden Energy Offshore Services",
     "ticker": "GEOS",
     "kurs": 6.55,
     "antall": 1228,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14246,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14376,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Dolphin Drilling",
     "ticker": "DDRIL",
     "kurs": 3.01,
     "antall": 2672,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14247,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14377,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Eqva",
     "ticker": "EQVA",
     "kurs": 2.1,
     "antall": 3830,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14248,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14378,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Havila Shipping",
     "ticker": "HAVI",
     "kurs": 1.33,
     "antall": 6047,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14250,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14380,
+    "portefolje_rebalansering_id": 1438,
     "navn": "NOS Nova",
     "ticker": "NOSN",
     "kurs": 1.015,
     "antall": 7924,
     "investert": 8043.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14242,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14372,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Aqua Bio Technology",
     "ticker": "ABTEC",
     "kurs": 4.58,
     "antall": 1756,
     "investert": 8042.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14245,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14375,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Grieg Seafood",
     "ticker": "GSF",
     "kurs": 21.18,
     "antall": 379,
     "investert": 8027.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14249,
-    "portefolje_rebalansering_id": 1425,
+    "id": 14379,
+    "portefolje_rebalansering_id": 1438,
     "navn": "Pioneer Property Group Pref",
     "ticker": "PPG",
     "kurs": 104.5,
     "antall": 76,
     "investert": 7942.0,
     "porteføljenavn": "undervurdert år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14255,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14385,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Havila Shipping",
     "ticker": "HAVI",
     "kurs": 1.33,
     "antall": 8223,
     "investert": 10937.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14252,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14382,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Norske Skog",
     "ticker": "NSKOG",
     "kurs": 42.55,
     "antall": 257,
     "investert": 10935.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14260,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14390,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Reach Subsea",
     "ticker": "REACH",
     "kurs": 5.35,
     "antall": 2044,
     "investert": 10935.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14257,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14387,
+    "portefolje_rebalansering_id": 1439,
     "navn": "BEWi",
     "ticker": "BEWI",
     "kurs": 17.4,
     "antall": 628,
     "investert": 10927.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14251,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14381,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Panoro Energy",
     "ticker": "PEN",
     "kurs": 30.1,
     "antall": 363,
     "investert": 10926.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14259,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14389,
+    "portefolje_rebalansering_id": 1439,
     "navn": "OKEA",
     "ticker": "OKEA",
     "kurs": 48.3,
     "antall": 226,
     "investert": 10916.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14253,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14383,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Pexip Holding",
     "ticker": "PEXIP",
     "kurs": 82.6,
     "antall": 132,
     "investert": 10903.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14254,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14384,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Smartoptics Group",
     "ticker": "SMOP",
     "kurs": 68.0,
     "antall": 160,
     "investert": 10880.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14256,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14386,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Entra",
     "ticker": "ENTRA",
     "kurs": 107.4,
     "antall": 101,
     "investert": 10847.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14258,
-    "portefolje_rebalansering_id": 1426,
+    "id": 14388,
+    "portefolje_rebalansering_id": 1439,
     "navn": "Nordic Semiconductor",
     "ticker": "NOD",
     "kurs": 193.2,
     "antall": 56,
     "investert": 10819.0,
     "porteføljenavn": "overvurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14261,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14391,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Nordic Mining",
     "ticker": "NOM",
     "kurs": 0.2325,
     "antall": 26635,
     "investert": 6193.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14265,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14395,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Techstep",
     "ticker": "TECH",
     "kurs": 1.815,
     "antall": 3412,
     "investert": 6193.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14262,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14392,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Itera",
     "ticker": "ITERA",
     "kurs": 5.76,
     "antall": 1075,
     "investert": 6192.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14266,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14396,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Eqva",
     "ticker": "EQVA",
     "kurs": 2.1,
     "antall": 2948,
     "investert": 6191.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14267,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14397,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Arribatec Group",
     "ticker": "ARR",
     "kurs": 6.04,
     "antall": 1025,
     "investert": 6191.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14264,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14394,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Cavendish Hydrogen",
     "ticker": "CAVEN",
     "kurs": 3.42,
     "antall": 1810,
     "investert": 6190.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14270,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14400,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Navamedic",
     "ticker": "NAVA",
     "kurs": 10.6,
     "antall": 584,
     "investert": 6190.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14263,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14393,
+    "portefolje_rebalansering_id": 1440,
     "navn": "PetroNor E&P",
     "ticker": "PNOR",
     "kurs": 11.62,
     "antall": 532,
     "investert": 6182.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14269,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14399,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Polaris Media",
     "ticker": "POL",
     "kurs": 62.8,
     "antall": 98,
     "investert": 6154.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14268,
-    "portefolje_rebalansering_id": 1427,
+    "id": 14398,
+    "portefolje_rebalansering_id": 1440,
     "navn": "Odfjell B",
     "ticker": "ODFB",
     "kurs": 129.4,
     "antall": 47,
     "investert": 6082.0,
     "porteføljenavn": "undervurdert kvartal",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14271,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14401,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Ace Digital",
     "ticker": "ACED",
     "kurs": 0.36,
     "antall": 21360,
     "investert": 7690.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14272,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14402,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Huddlestock Fintech",
     "ticker": "HUDL",
     "kurs": 0.62,
     "antall": 12402,
     "investert": 7689.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14274,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14404,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Scana",
     "ticker": "SCANA",
     "kurs": 1.425,
     "antall": 5396,
     "investert": 7689.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14276,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14406,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Green Minerals",
     "ticker": "GEM",
     "kurs": 0.62,
     "antall": 12402,
     "investert": 7689.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14277,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14407,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Lifecare",
     "ticker": "LIFE",
     "kurs": 0.2875,
     "antall": 26746,
     "investert": 7689.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14278,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14408,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Cavendish Hydrogen",
     "ticker": "CAVEN",
     "kurs": 3.42,
     "antall": 2248,
     "investert": 7688.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14279,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14409,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Elliptic Laboratories",
     "ticker": "ELABS",
     "kurs": 1.79,
     "antall": 4295,
     "investert": 7688.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14280,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14410,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Selvaag Bolig",
     "ticker": "SBO",
     "kurs": 30.5,
     "antall": 252,
     "investert": 7686.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14275,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14405,
+    "portefolje_rebalansering_id": 1441,
     "navn": "Dellia Group",
     "ticker": "DELIA",
     "kurs": 14.54,
     "antall": 528,
     "investert": 7677.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14273,
-    "portefolje_rebalansering_id": 1428,
+    "id": 14403,
+    "portefolje_rebalansering_id": 1441,
     "navn": "ArcticZymes Technologies",
     "ticker": "AZT",
     "kurs": 24.9,
     "antall": 308,
     "investert": 7669.0,
     "porteføljenavn": "overvurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14283,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14413,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Dolphin Drilling",
     "ticker": "DDRIL",
     "kurs": 3.01,
     "antall": 2841,
     "investert": 8551.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14290,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14420,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Aqua Bio Technology",
     "ticker": "ABTEC",
     "kurs": 4.58,
     "antall": 1867,
     "investert": 8551.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14288,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14418,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Vår Energi",
     "ticker": "VAR",
     "kurs": 44.07,
     "antall": 194,
     "investert": 8550.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14285,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14415,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Golden Energy Offshore Services",
     "ticker": "GEOS",
     "kurs": 6.55,
     "antall": 1305,
     "investert": 8548.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14289,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14419,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Norsk Hydro",
     "ticker": "NHY",
     "kurs": 66.7,
     "antall": 128,
     "investert": 8538.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14281,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14411,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Grieg Seafood",
     "ticker": "GSF",
     "kurs": 21.18,
     "antall": 403,
     "investert": 8536.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14287,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14417,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Telenor",
     "ticker": "TEL",
     "kurs": 139.5,
     "antall": 61,
     "investert": 8510.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14284,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14414,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Kongsberg Gruppen",
     "ticker": "KOG",
     "kurs": 405.0,
     "antall": 21,
     "investert": 8505.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14282,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14412,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Equinor",
     "ticker": "EQNR",
     "kurs": 384.1,
     "antall": 22,
     "investert": 8450.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14286,
-    "portefolje_rebalansering_id": 1429,
+    "id": 14416,
+    "portefolje_rebalansering_id": 1442,
     "navn": "Aker BP",
     "ticker": "AKRBP",
     "kurs": 311.1,
     "antall": 27,
     "investert": 8400.0,
     "porteføljenavn": "undervurdertvurdert log år",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14292,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14422,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Eqva",
     "ticker": "EQVA",
     "kurs": 2.1,
     "antall": 4977,
     "investert": 10452.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14296,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14426,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Deep Value Driller",
     "ticker": "DVD",
     "kurs": 2.28,
     "antall": 4584,
     "investert": 10452.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14293,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14423,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Havila Shipping",
     "ticker": "HAVI",
     "kurs": 1.33,
     "antall": 7858,
     "investert": 10451.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14294,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14424,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Pioneer Property Group Pref",
     "ticker": "PPG",
     "kurs": 104.5,
     "antall": 100,
     "investert": 10450.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14299,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14429,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Lumi Gruppen",
     "ticker": "LUMI",
     "kurs": 16.2,
     "antall": 645,
     "investert": 10449.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14300,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14430,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Eidesvik Offshore",
     "ticker": "EIOF",
     "kurs": 18.55,
     "antall": 563,
     "investert": 10444.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14297,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14427,
+    "portefolje_rebalansering_id": 1443,
     "navn": "HAV Group",
     "ticker": "HAV",
     "kurs": 10.35,
     "antall": 1009,
     "investert": 10443.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14291,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14421,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Grieg Seafood",
     "ticker": "GSF",
     "kurs": 21.18,
     "antall": 493,
     "investert": 10442.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14295,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14425,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Western Bulk Chartering",
     "ticker": "WEST",
     "kurs": 25.4,
     "antall": 411,
     "investert": 10439.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14298,
-    "portefolje_rebalansering_id": 1430,
+    "id": 14428,
+    "portefolje_rebalansering_id": 1443,
     "navn": "Solstad Offshore",
     "ticker": "SOFF",
     "kurs": 76.7,
     "antall": 136,
     "investert": 10431.0,
     "porteføljenavn": "undervurdert år trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14303,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14433,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Observe Medical",
     "ticker": "OBSRV",
     "kurs": 0.86,
     "antall": 12088,
     "investert": 10396.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14301,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14431,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Webstep",
     "ticker": "WSTEP",
     "kurs": 11.55,
     "antall": 900,
     "investert": 10395.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14305,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14435,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Eqva",
     "ticker": "EQVA",
     "kurs": 2.1,
     "antall": 4950,
     "investert": 10395.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14308,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14438,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Arribatec Group",
     "ticker": "ARR",
     "kurs": 6.04,
     "antall": 1721,
     "investert": 10395.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14310,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14440,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Aker Solutions",
     "ticker": "AKSO",
     "kurs": 37.64,
     "antall": 276,
     "investert": 10389.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14307,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14437,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Navamedic",
     "ticker": "NAVA",
     "kurs": 10.6,
     "antall": 980,
     "investert": 10388.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14302,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14432,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Norwegian Air Shuttle",
     "ticker": "NAS",
     "kurs": 14.63,
     "antall": 710,
     "investert": 10387.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14309,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14439,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Norske Skog",
     "ticker": "NSKOG",
     "kurs": 42.55,
     "antall": 244,
     "investert": 10382.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14304,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14434,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Pioneer Property Group Pref",
     "ticker": "PPG",
     "kurs": 104.5,
     "antall": 99,
     "investert": 10346.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14306,
-    "portefolje_rebalansering_id": 1431,
+    "id": 14436,
+    "portefolje_rebalansering_id": 1444,
     "navn": "Bonheur",
     "ticker": "BONHR",
     "kurs": 292.5,
     "antall": 35,
     "investert": 10238.0,
     "porteføljenavn": "mcap/drift trygg",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
     "id": 13993,
@@ -1870,443 +1870,553 @@
     "kjopsdato": "2026-10-28"
   },
   {
-    "id": 14313,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14443,
+    "portefolje_rebalansering_id": 1445,
     "navn": "PetroNor E&P",
     "ticker": "PNOR",
     "kurs": 11.62,
     "antall": 759,
     "investert": 8820.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14317,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14447,
+    "portefolje_rebalansering_id": 1445,
     "navn": "Vår Energi",
     "ticker": "VAR",
     "kurs": 44.07,
     "antall": 200,
     "investert": 8814.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14312,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14442,
+    "portefolje_rebalansering_id": 1445,
     "navn": "Hunter Group",
     "ticker": "HUNT",
     "kurs": 30.9,
     "antall": 285,
     "investert": 8806.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14316,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14446,
+    "portefolje_rebalansering_id": 1445,
     "navn": "NORBIT",
     "ticker": "NORBT",
     "kurs": 190.8,
     "antall": 46,
     "investert": 8777.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14319,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14449,
+    "portefolje_rebalansering_id": 1445,
     "navn": "Klaveness Combination Carriers",
     "ticker": "KCC",
     "kurs": 112.4,
     "antall": 78,
     "investert": 8767.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14315,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14445,
+    "portefolje_rebalansering_id": 1445,
     "navn": "Medistim",
     "ticker": "MEDI",
     "kurs": 350.0,
     "antall": 25,
     "investert": 8750.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14318,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14448,
+    "portefolje_rebalansering_id": 1445,
     "navn": "DOF Group",
     "ticker": "DOFG",
     "kurs": 150.1,
     "antall": 58,
     "investert": 8706.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14311,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14441,
+    "portefolje_rebalansering_id": 1445,
     "navn": "Okeanis Eco Tankers",
     "ticker": "OET",
     "kurs": 866.0,
     "antall": 10,
     "investert": 8660.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14314,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14444,
+    "portefolje_rebalansering_id": 1445,
     "navn": "CMB.TECH NV",
     "ticker": "CMBTO",
     "kurs": 201.0,
     "antall": 43,
     "investert": 8643.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14320,
-    "portefolje_rebalansering_id": 1432,
+    "id": 14450,
+    "portefolje_rebalansering_id": 1445,
     "navn": "Protector Forsikring",
     "ticker": "PROT",
     "kurs": 529.0,
     "antall": 16,
     "investert": 8464.0,
     "porteføljenavn": "kvartal lønnsom vekst",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14322,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14452,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Eqva",
     "ticker": "EQVA",
     "kurs": 2.1,
     "antall": 4104,
     "investert": 8618.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14326,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14456,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Deep Value Driller",
     "ticker": "DVD",
     "kurs": 2.28,
     "antall": 3780,
     "investert": 8618.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14324,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14454,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Norwegian Air Shuttle",
     "ticker": "NAS",
     "kurs": 14.63,
     "antall": 589,
     "investert": 8617.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14330,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14460,
+    "portefolje_rebalansering_id": 1446,
     "navn": "ABG Sundal Collier Holding",
     "ticker": "ABG",
     "kurs": 6.93,
     "antall": 1243,
     "investert": 8614.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14325,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14455,
+    "portefolje_rebalansering_id": 1446,
     "navn": "PetroNor E&P",
     "ticker": "PNOR",
     "kurs": 11.62,
     "antall": 741,
     "investert": 8610.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14329,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14459,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Eidesvik Offshore",
     "ticker": "EIOF",
     "kurs": 18.55,
     "antall": 464,
     "investert": 8607.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14321,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14451,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Pareto Bank",
     "ticker": "PARB",
     "kurs": 50.0,
     "antall": 172,
     "investert": 8600.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14323,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14453,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Grieg Seafood",
     "ticker": "GSF",
     "kurs": 21.18,
     "antall": 406,
     "investert": 8599.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14327,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14457,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Norske Skog",
     "ticker": "NSKOG",
     "kurs": 42.55,
     "antall": 202,
     "investert": 8595.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14328,
-    "portefolje_rebalansering_id": 1433,
+    "id": 14458,
+    "portefolje_rebalansering_id": 1446,
     "navn": "Austevoll Seafood",
     "ticker": "AUSS",
     "kurs": 89.4,
     "antall": 96,
     "investert": 8582.0,
     "porteføljenavn": "spearman år mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14332,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14462,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Reach Subsea",
     "ticker": "REACH",
     "kurs": 5.35,
     "antall": 1619,
     "investert": 8662.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14334,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14464,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Selvaag Bolig",
     "ticker": "SBO",
     "kurs": 30.5,
     "antall": 284,
     "investert": 8662.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14338,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14468,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Arribatec Group",
     "ticker": "ARR",
     "kurs": 6.04,
     "antall": 1434,
     "investert": 8661.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14333,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14463,
+    "portefolje_rebalansering_id": 1447,
     "navn": "NRC Group",
     "ticker": "NRC",
     "kurs": 9.85,
     "antall": 879,
     "investert": 8658.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14337,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14467,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Aker Solutions",
     "ticker": "AKSO",
     "kurs": 37.64,
     "antall": 230,
     "investert": 8657.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14331,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14461,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Moreld",
     "ticker": "MORLD",
     "kurs": 30.8,
     "antall": 281,
     "investert": 8655.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14340,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14470,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Telenor",
     "ticker": "TEL",
     "kurs": 139.5,
     "antall": 62,
     "investert": 8649.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14335,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14465,
+    "portefolje_rebalansering_id": 1447,
     "navn": "SATS",
     "ticker": "SATS",
     "kurs": 48.5,
     "antall": 178,
     "investert": 8633.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14336,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14466,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Odfjell Technology",
     "ticker": "OTL",
     "kurs": 63.3,
     "antall": 136,
     "investert": 8609.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14339,
-    "portefolje_rebalansering_id": 1434,
+    "id": 14469,
+    "portefolje_rebalansering_id": 1447,
     "navn": "Bonheur",
     "ticker": "BONHR",
     "kurs": 292.5,
     "antall": 29,
     "investert": 8482.0,
     "porteføljenavn": "spearman kvartal mcap",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14345,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14475,
+    "portefolje_rebalansering_id": 1448,
     "navn": "NRC Group",
     "ticker": "NRC",
     "kurs": 9.85,
     "antall": 874,
     "investert": 8609.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14343,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14473,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Arribatec Group",
     "ticker": "ARR",
     "kurs": 6.04,
     "antall": 1425,
     "investert": 8607.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14346,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14476,
+    "portefolje_rebalansering_id": 1448,
     "navn": "ABG Sundal Collier Holding",
     "ticker": "ABG",
     "kurs": 6.93,
     "antall": 1242,
     "investert": 8607.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14349,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14479,
+    "portefolje_rebalansering_id": 1448,
     "navn": "AF Gruppen",
     "ticker": "AFG",
     "kurs": 226.5,
     "antall": 38,
     "investert": 8607.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14348,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14478,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Webstep",
     "ticker": "WSTEP",
     "kurs": 11.55,
     "antall": 745,
     "investert": 8605.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14342,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14472,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Selvaag Bolig",
     "ticker": "SBO",
     "kurs": 30.5,
     "antall": 282,
     "investert": 8601.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14341,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14471,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Moreld",
     "ticker": "MORLD",
     "kurs": 30.8,
     "antall": 279,
     "investert": 8593.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14347,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14477,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Aker Solutions",
     "ticker": "AKSO",
     "kurs": 37.64,
     "antall": 228,
     "investert": 8582.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14350,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14480,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Telenor",
     "ticker": "TEL",
     "kurs": 139.5,
     "antall": 61,
     "investert": 8510.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
   },
   {
-    "id": 14344,
-    "portefolje_rebalansering_id": 1435,
+    "id": 14474,
+    "portefolje_rebalansering_id": 1448,
     "navn": "Bonheur",
     "ticker": "BONHR",
     "kurs": 292.5,
     "antall": 29,
     "investert": 8482.0,
     "porteføljenavn": "spearman kombi alle",
-    "kjopsdato": "2026-12-24"
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14486,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Deep Value Driller",
+    "ticker": "DVD",
+    "kurs": 2.28,
+    "antall": 3789,
+    "investert": 8639.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14481,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "NRC Group",
+    "ticker": "NRC",
+    "kurs": 9.85,
+    "antall": 877,
+    "investert": 8638.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14482,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Komplett",
+    "ticker": "KOMPL",
+    "kurs": 6.66,
+    "antall": 1297,
+    "investert": 8638.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14484,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Reach Subsea",
+    "ticker": "REACH",
+    "kurs": 5.35,
+    "antall": 1614,
+    "investert": 8635.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14489,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Norwegian Air Shuttle",
+    "ticker": "NAS",
+    "kurs": 14.63,
+    "antall": 590,
+    "investert": 8632.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14487,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Moreld",
+    "ticker": "MORLD",
+    "kurs": 30.8,
+    "antall": 280,
+    "investert": 8624.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14485,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Lerøy Seafood Group",
+    "ticker": "LSG",
+    "kurs": 43.76,
+    "antall": 197,
+    "investert": 8621.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14490,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Grieg Seafood",
+    "ticker": "GSF",
+    "kurs": 21.18,
+    "antall": 407,
+    "investert": 8620.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14488,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Austevoll Seafood",
+    "ticker": "AUSS",
+    "kurs": 89.4,
+    "antall": 96,
+    "investert": 8582.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
+  },
+  {
+    "id": 14483,
+    "portefolje_rebalansering_id": 1449,
+    "navn": "Bonheur",
+    "ticker": "BONHR",
+    "kurs": 292.5,
+    "antall": 29,
+    "investert": 8482.0,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-25"
   }
 ]
