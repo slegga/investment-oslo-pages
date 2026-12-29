@@ -15676,5 +15676,203 @@
     "kjopssum": 87805.76,
     "kommentar": null,
     "kilde": "rebalansering"
+  },
+  {
+    "id": 1465,
+    "portefolje_id": 1,
+    "porteføljenavn": "Størst",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 95952.69,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1466,
+    "portefolje_id": 2,
+    "porteføljenavn": "overvurdert år",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 93202.72800000002,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1467,
+    "portefolje_id": 3,
+    "porteføljenavn": "undervurdert år",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 82234.559,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1468,
+    "portefolje_id": 4,
+    "porteføljenavn": "overvurdert kvartal",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 111561.08000000002,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1469,
+    "portefolje_id": 5,
+    "porteføljenavn": "undervurdert kvartal",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 66378.29000000001,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1470,
+    "portefolje_id": 6,
+    "porteføljenavn": "overvurdertvurdert log år",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 77793.993,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1471,
+    "portefolje_id": 7,
+    "porteføljenavn": "undervurdertvurdert log år",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 86327.61,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1472,
+    "portefolje_id": 8,
+    "porteføljenavn": "undervurdert år trygg",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 105163.95,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1473,
+    "portefolje_id": 9,
+    "porteføljenavn": "mcap/drift trygg",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 105161.35,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1474,
+    "portefolje_id": 10,
+    "porteføljenavn": "overvurdert år bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 85761.8,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": null,
+    "portefolje_id": 11,
+    "porteføljenavn": "undervurdert år bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 75607.85,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": 1475,
+    "portefolje_id": 12,
+    "porteføljenavn": "overvurdert kvartal bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 97786.94,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": null,
+    "portefolje_id": 13,
+    "porteføljenavn": "undervurdert kvartal bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 74030.63,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": 1476,
+    "portefolje_id": 14,
+    "porteføljenavn": "overvurdertvurdert log år bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 78679.5402,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1477,
+    "portefolje_id": 15,
+    "porteføljenavn": "undervurdertvurdert log år bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 74531.52,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": null,
+    "portefolje_id": 16,
+    "porteføljenavn": "undervurdert år trygg bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 101114.22,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": null,
+    "portefolje_id": 17,
+    "porteføljenavn": "mcap/drift trygg bytt4",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 98657.37,
+    "kommentar": null,
+    "kilde": "verdi"
+  },
+  {
+    "id": 1478,
+    "portefolje_id": 18,
+    "porteføljenavn": "kvartal lønnsom vekst",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 91486.09,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1479,
+    "portefolje_id": 19,
+    "porteføljenavn": "spearman år mcap",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 86881.12,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1480,
+    "portefolje_id": 20,
+    "porteføljenavn": "spearman kvartal mcap",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 89081.73,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1481,
+    "portefolje_id": 21,
+    "porteføljenavn": "spearman kombi alle",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 88293.38000000002,
+    "kommentar": null,
+    "kilde": "rebalansering"
+  },
+  {
+    "id": 1482,
+    "portefolje_id": 22,
+    "porteføljenavn": "spearman AvgAbs cap ±5 kombi alle",
+    "kjopsdato": "2026-12-29",
+    "kjopssum": 88151.39999999998,
+    "kommentar": null,
+    "kilde": "rebalansering"
   }
 ]
